@@ -1,0 +1,22 @@
+[
+  { "name": "Jharia Bazar", "aliases": ["jharia", "jharia bazar", "jharia bajar", "jhariya"], "lat": 23.7453, "lng": 86.4111 },
+  { "name": "Bokapahari", "aliases": ["bokapahari", "boka pahari", "bokapahadi"], "lat": 23.7392, "lng": 86.4178 },
+  { "name": "Lilori Pathra", "aliases": ["lilori", "lilori pathra", "lilori patra", "liloripathra"], "lat": 23.7512, "lng": 86.3995 },
+  { "name": "Lodna", "aliases": ["lodna", "lodhna"], "lat": 23.7298, "lng": 86.4262 },
+  { "name": "Bhowra", "aliases": ["bhowra", "bhaura", "bhowrah"], "lat": 23.7131, "lng": 86.4167 },
+  { "name": "Bastacola", "aliases": ["bastacola", "basta kola", "bastakola"], "lat": 23.7587, "lng": 86.4231 },
+  { "name": "Kusunda", "aliases": ["kusunda", "kusumda"], "lat": 23.7795, "lng": 86.3998 },
+  { "name": "Ghanudih", "aliases": ["ghanudih", "ghanu dih", "ghanudeeh"], "lat": 23.7483, "lng": 86.4317 },
+  { "name": "Kujama", "aliases": ["kujama", "kujaama"], "lat": 23.7409, "lng": 86.4012 },
+  { "name": "Sudamdih", "aliases": ["sudamdih", "sudam dih", "sudamdeeh"], "lat": 23.6935, "lng": 86.4357 },
+  { "name": "Jealgora", "aliases": ["jealgora", "jiyalgora", "jialgora"], "lat": 23.7364, "lng": 86.3846 },
+  { "name": "Golakdih", "aliases": ["golakdih", "golak dih"], "lat": 23.7556, "lng": 86.4093 },
+  { "name": "Balihari", "aliases": ["balihari", "bali hari"], "lat": 23.7642, "lng": 86.3901 },
+  { "name": "Rajapur", "aliases": ["rajapur", "raja pur"], "lat": 23.7334, "lng": 86.4094 },
+  { "name": "Alkusa", "aliases": ["alkusa", "alkusha"], "lat": 23.7226, "lng": 86.3967 },
+  { "name": "Bera", "aliases": ["bera", "bera basti"], "lat": 23.7516, "lng": 86.4402 },
+  { "name": "Tisra", "aliases": ["tisra", "tisraa"], "lat": 23.7253, "lng": 86.4451 },
+  { "name": "Kenduadih", "aliases": ["kenduadih", "kendua", "kenduadeeh"], "lat": 23.7715, "lng": 86.3812 },
+  { "name": "Pathardih", "aliases": ["pathardih", "pathar dih"], "lat": 23.6846, "lng": 86.4153 },
+  { "name": "Chasnala", "aliases": ["chasnala", "chas nala"], "lat": 23.6784, "lng": 86.4393 }
+]

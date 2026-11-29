@@ -1,0 +1,20 @@
+{
+  "hazards": {
+    "smoke": ["dhuan", "dhuaan", "dhuwan", "dhua", "dhuye", "dhuen", "dhoan", "dhonya", "dhoya", "smoke", "smoking", "dhundh"],
+    "fire": ["aag", "aagi", "jalna", "jalta", "jalti", "jal raha", "jal rahi", "lapat", "angaar", "agun", "fire", "flame", "burning", "sulag", "sulagna"],
+    "crack": ["daraar", "darar", "dararen", "phat", "phata", "phati", "phat gaya", "phat gayi", "fat gaya", "phatal", "crack", "cracks", "cracked", "chir"],
+    "subsidence": ["dhans", "dhansa", "dhansi", "dhasna", "dhas", "dhasa", "dhas gaya", "gadda", "gaddha", "gaddhe", "khaai", "baith gayi", "baith gaya", "neeche chala", "dhasaan", "dhos", "sinking", "sink", "sunk", "collapse", "collapsed", "caved", "hole", "pit"],
+    "heat": ["garam", "garmi", "tap", "tapna", "tap raha", "tapti", "bhaap", "bhap", "gorom", "hot", "heat", "warm", "steam"],
+    "gas": ["gas", "gais", "badboo", "badbu", "gandh", "saans", "sans", "dam ghut", "ghutan", "khansi", "chakkar", "smell", "fumes", "breathing", "suffocate"]
+  },
+  "people": {
+    "children": ["bachche", "bacche", "bachcha", "bachchon", "bachon", "bacha", "bachi", "chhote", "baccha", "children", "kids", "child", "chhele", "chhelemeye"],
+    "school": ["school", "skool", "vidyalay", "vidyalaya", "pathshala", "anganwadi", "aanganwadi"],
+    "homes": ["ghar", "gharon", "makaan", "makan", "basti", "mohalla", "colony", "house", "houses", "home", "homes", "bari"],
+    "people": ["log", "logon", "aadmi", "parivaar", "parivar", "people", "family", "families", "lok"],
+    "elderly": ["buzurg", "budhe", "budhi", "dada", "dadi", "nana", "nani", "elderly", "old"],
+    "public place": ["mandir", "masjid", "market", "bazaar", "bajar", "haat", "station", "hospital", "road", "sadak", "rasta", "temple"]
+  },
+  "urgency": ["abhi", "turant", "jaldi", "badh raha", "badh rahi", "badhta", "zyada", "jyada", "bahut", "girne", "gir raha", "gir jayega", "khatra", "khatarnak", "emergency", "urgent", "now", "spreading", "growing", "danger", "dangerous", "ekhuni", "taratari"],
+  "landmarks": ["school", "skool", "vidyalay", "mandir", "masjid", "station", "hospital", "market", "bazaar", "talab", "pokhar", "kuan", "nala", "road", "sadak", "chowk", "mod", "pul", "tanki", "dukaan", "colliery", "khadaan", "khadan", "office", "anganwadi", "panchayat", "temple"]
+}

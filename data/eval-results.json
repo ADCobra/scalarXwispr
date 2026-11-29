@@ -1,0 +1,24 @@
+{
+  "rulesOnly": {
+    "exact": 30,
+    "total": 30,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "modelOnly": {
+    "exact": 26,
+    "total": 30,
+    "precision": 0.93,
+    "recall": 0.93,
+    "f1": 0.93
+  },
+  "combined": {
+    "exact": 30,
+    "total": 30,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "at": "2026-11-29T16:28:00.617Z"
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jharia Bol — Officer dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23d9480f%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22white%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/officer.css">
+</head>
+<body class="officer">
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">बो</span>Jharia Bol <small>· officer dashboard</small></a>
+    <div class="live"><span class="dot" id="liveDot"></span><span id="liveText">connecting…</span></div>
+    <nav class="nav">
+      <button class="hbtn" id="voiceAlerts" title="Speak alerts out loud">🔇 Voice alerts off</button>
+      <button class="hbtn hidden" id="resetBtn" title="Restore the 20 sample reports">↺ Reset demo</button>
+      <a href="/">Resident app</a>
+    </nav>
+  </header>
+
+  <div class="alert-bar hidden" id="alertBar"></div>
+
+  <div class="layout">
+    <div class="map-col">
+      <div id="map"></div>
+      <div class="legend">
+        <span><i style="background:var(--high)"></i>High</span>
+        <span><i style="background:var(--med)"></i>Medium</span>
+        <span><i style="background:var(--low)"></i>Low</span>
+        <span><i style="background:#adb5bd"></i>Resolved</span>
+        <span><i class="ring"></i>Hotspot (3+ reports)</span>
+      </div>
+    </div>
+
+    <aside class="side">
+      <section class="priority">
+        <h2>🚨 Pehle yahan jaayein <small>Where to send a team first</small></h2>
+        <ol id="priority"></ol>
+      </section>
+
+      <section class="stats" id="stats"></section>
+
+      <div class="filters" id="filters">
+        <button data-f="open" class="active">Open</button>
+        <button data-f="New">New</button>
+        <button data-f="Team sent">Team sent</button>
+        <button data-f="Resolved">Resolved</button>
+        <button data-f="all">All</button>
+      </div>
+      <ul class="list" id="list"></ul>
+    </aside>
+  </div>
+
+  <div class="drawer hidden" id="drawer">
+    <div class="drawer-inner">
+      <button class="close" id="closeDrawer" aria-label="Close">✕</button>
+      <div id="detail"></div>
+      <h3>Update</h3>
+      <div class="row">
+        <select id="statusSel" style="flex:1">
+          <option>New</option><option>Team sent</option><option>Resolved</option>
+        </select>
+      </div>
+      <h3>Message to resident <small class="muted">— click the box and dictate with your Wispr Flow hotkey</small></h3>
+      <textarea id="noteBox" placeholder="Team bhej di gayi hai, kal tak barricade lag jayega"></textarea>
+      <button class="btn primary block" id="saveBtn" style="margin-top:10px">Save & notify resident</button>
+    </div>
+  </div>
+
+  <div class="drawer hidden" id="pinModal" style="justify-content:center;align-items:center">
+    <div class="card" style="width:min(360px,92vw)">
+      <h2>Officer PIN</h2>
+      <p class="muted">This dashboard is protected. Enter the PIN set in OFFICER_PIN.</p>
+      <input type="password" id="pinInput" inputmode="numeric" autocomplete="off">
+      <button class="btn primary block" id="pinGo" style="margin-top:10px">Open dashboard</button>
+      <p class="muted" id="pinErr" style="color:var(--high)"></p>
+    </div>
+  </div>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/js/officer.js"></script>
+</body>
+</html>

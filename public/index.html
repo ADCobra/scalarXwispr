@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#d9480f">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Jharia Bol — bolkar khatra report karein</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23d9480f%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22white%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="brand-mark">बो</span>Jharia Bol <small>· voice hazard reporting</small></a>
+    <nav class="nav">
+      <a href="#/" data-nav="home">Report</a>
+      <a href="#/status" data-nav="status" data-i18n="navStatus">Status</a>
+      <a href="/officer">Officer</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div id="keyBanner" class="banner hidden"></div>
+    <div id="offlineBanner" class="banner offline hidden"></div>
+
+    <section id="view-home">
+      <div class="langs" id="langs">
+        <button class="lang" data-lang="hi">हिंदी<small>Hindi</small></button>
+        <button class="lang" data-lang="bn">বাংলা<small>Bengali</small></button>
+        <button class="lang" data-lang="en">English<small>English</small></button>
+        <button class="lang" data-lang="other">🎙️<small data-i18n="otherLang">Other</small></button>
+      </div>
+
+      <div class="hero">
+        <h1 data-i18n="title">Khatra dikha? Bolkar batayein.</h1>
+        <p data-i18n="subtitle">Dhuan, aag, daraar, zameen dhansna, garam zameen ya gas.</p>
+      </div>
+
+      <div id="questionBox" class="question hidden"></div>
+
+      <div class="mic-zone">
+        <button class="mic" id="micBtn" aria-label="Record">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+        </button>
+        <div class="mic-label" id="micLabel" data-i18n="tapToSpeak">Dabaayein aur boliye</div>
+        <div class="mic-hint" id="micHint"></div>
+        <div class="transcript empty" id="transcript" data-i18n="transcriptEmpty">Aapki baat yahan dikhegi…</div>
+      </div>
+
+      <details class="alt" id="typeBox">
+        <summary data-i18n="typeInstead">Bol nahi sakte? Yahan likhein (Wispr Flow se bhi bol sakte hain)</summary>
+        <textarea id="typed" placeholder="Jaise: Bokapahari mein school ke peeche daraar se dhuan nikal raha hai"></textarea>
+        <button class="btn primary block" id="typedSubmit" style="margin-top:8px" data-i18n="send">Aage badhein</button>
+      </details>
+
+      <details class="alt" open>
+        <summary data-i18n="samplesTitle">Sample report try karein (bina mic ke)</summary>
+        <div class="samples" id="samples"></div>
+      </details>
+
+      <div id="mineWrap" class="alt hidden">
+        <h3 class="muted" data-i18n="mine">Aapki reports</h3>
+        <div class="mine" id="mine"></div>
+      </div>
+    </section>
+
+    <section id="view-voicenote" class="hidden">
+      <div class="card">
+        <h2>🎙️ Voice note</h2>
+        <p class="muted">Apni bhasha mein boliye — Khortha, Santhali, ya koi bhi. Officer aapki awaaz sunenge. / Speak in any language — the officer will listen to your recording.</p>
+        <div class="mic-zone">
+          <button class="mic" id="noteMic" aria-label="Record voice note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+          </button>
+          <div class="mic-label" id="noteLabel">Record</div>
+          <audio id="notePlayback" controls class="hidden" style="width:100%"></audio>
+        </div>
+        <h3>Jagah / Location — map par tap karein</h3>
+        <div id="noteMap" class="mini-map"></div>
+        <button class="btn primary block" id="noteSend" style="margin-top:12px" disabled>Bhejein / Send</button>
+      </div>
+    </section>
+
+    <section id="view-confirm" class="hidden">
+      <div class="card">
+        <h2 data-i18n="confirmTitle">Kya yeh sahi hai?</h2>
+        <div id="confirmBody"></div>
+        <div id="placePicker" class="hidden">
+          <h3 data-i18n="pickPlace">Jagah chunein</h3>
+          <div class="row">
+            <select id="placeSelect" style="flex:1"></select>
+            <button class="btn ghost small" id="gpsBtn">📍 GPS</button>
+          </div>
+        </div>
+        <div class="center" style="margin-top:16px">
+          <button class="mic small-mic hidden" id="confirmMic" aria-label="Answer yes or no by voice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+          </button>
+        </div>
+        <div class="row" style="margin-top:14px">
+          <button class="btn ok" id="yesBtn" style="flex:1">✅ <span data-i18n="yes">Haan, sahi hai</span></button>
+          <button class="btn ghost" id="noBtn" style="flex:1">🔁 <span data-i18n="no">Dobara bolein</span></button>
+        </div>
+        <p class="muted center" id="confirmHint" style="margin-top:10px"></p>
+      </div>
+    </section>
+
+    <section id="view-ticket" class="hidden">
+      <div class="card center" id="ticketCard"></div>
+      <button class="btn ghost block" onclick="location.hash='#/'" data-i18n="newReport">Nayi report</button>
+    </section>
+
+    <section id="view-status" class="hidden">
+      <div class="hero">
+        <h1 data-i18n="statusTitle">Apni report ka haal jaanein</h1>
+        <p data-i18n="statusSub">Boliye: "JB 42 ka kya hua?"</p>
+      </div>
+      <div class="mic-zone">
+        <button class="mic" id="statusMic" aria-label="Ask status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+        </button>
+        <div class="transcript empty" id="statusTranscript">…</div>
+      </div>
+      <div class="row">
+        <input type="text" id="statusInput" placeholder="JB-0042" style="flex:1">
+        <button class="btn primary" id="statusGo" data-i18n="check">Dekhein</button>
+      </div>
+    </section>
+
+    <footer class="foot">Jharia Bol · prototype for India Runs on Voice · works without any API keys</footer>
+  </main>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/js/voice.js"></script>
+  <script src="/js/queue.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

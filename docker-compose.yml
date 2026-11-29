@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - WISPR_API_KEY=${WISPR_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OFFICER_PIN=${OFFICER_PIN:-}
+      - DEMO_RESET=${DEMO_RESET:-on}
+    volumes:
+      - jharia-data:/app/storage
+    restart: unless-stopped
+
+volumes:
+  jharia-data:
