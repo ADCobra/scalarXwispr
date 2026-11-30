@@ -1,0 +1,14 @@
+{
+  "note": "TEST FIXTURE - not real data. Hand-made per-pair LOS displacement (mm) and coherence for 3 grid cells, used only by --dry-run and pytest.",
+  "pairs": [
+    { "id": "FIXTURE_PAIR_1", "ref": "2026-01-01", "sec": "2026-01-13" },
+    { "id": "FIXTURE_PAIR_2", "ref": "2026-01-13", "sec": "2026-01-25" },
+    { "id": "FIXTURE_PAIR_3", "ref": "2026-01-25", "sec": "2026-02-06" },
+    { "id": "FIXTURE_PAIR_4", "ref": "2026-02-06", "sec": "2026-02-18" }
+  ],
+  "cells": {
+    "r30c23": { "mm": [-0.8, -0.7, -0.9, -0.6], "coherence": [0.6, 0.55, 0.7, 0.62] },
+    "r20c20": { "mm": [0.1, -0.1, 0.0, 0.1], "coherence": [0.8, 0.8, 0.75, 0.8] },
+    "r12c40": { "mm": [-2.0, 3.0, -1.0, 2.0], "coherence": [0.2, 0.25, 0.1, 0.3] }
+  }
+}

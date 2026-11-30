@@ -22,10 +22,10 @@ const req = async (method, url, body, pin) => {
 test.before(async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'jb-test-'));
   server = spawn(process.execPath, ['--disable-warning=ExperimentalWarning', path.join(__dirname, '..', 'server.js')], {
-    env: { ...process.env, PORT: String(PORT), DATA_DIR: dir, OFFICER_PIN: PIN, WISPR_API_KEY: '', GEMINI_API_KEY: '' },
+    env: { ...process.env, PORT: String(PORT), DATA_DIR: dir, LAYERS_DIR: fs.mkdtempSync(path.join(os.tmpdir(), 'jb-nolayers-')), OFFICER_PIN: PIN, WISPR_API_KEY: '', GEMINI_API_KEY: '' },
     stdio: 'ignore'
   });
-  for (let i = 0; i < 50; i++) {
+  for (let i = 0; i < 150; i++) {
     try { if ((await fetch(`${BASE}/api/health`)).ok) return; } catch {}
     await new Promise(r => setTimeout(r, 100));
   }
@@ -40,6 +40,17 @@ test('health works with no keys and reports seeded data', async () => {
   assert.strictEqual(body.reports, 20);
   assert.strictEqual(body.speech, 'browser');
   assert.strictEqual(body.pinRequired, true);
+});
+
+test('with no satellite layers generated, the app says so instead of showing zeros', async () => {
+  const { body } = await req('GET', '/api/layers');
+  for (const n of ['lst', 'insar', 'firms', 'fire_zones']) {
+    assert.strictEqual(body.layers[n].available, false);
+    assert.strictEqual(body.layers[n].reason, 'Satellite layer not generated yet');
+  }
+  const t = await req('GET', '/api/reports/JB-0001?lang=en');
+  assert.strictEqual(t.body.satellite.available, false);
+  assert.strictEqual(t.body.satellite.en, 'Satellite layer not generated yet.');
 });
 
 test('home page and officer page are served', async () => {

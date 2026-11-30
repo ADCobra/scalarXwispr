@@ -1,0 +1,10 @@
+{
+  "layer": "fire_zones",
+  "note": "Empty on purpose. No fire-zone boundaries are invented. Fill it with scripts/satellite/convert_fire_zones.py from a georeferenced GeoJSON (for example the outputs of the OpenCV Jharia coal-fire detection project).",
+  "schema": {
+    "provenance": "{ source, product, scenes: [{ id, date }], processing, generated_at, script }",
+    "features": "GeoJSON Features with Polygon or MultiPolygon geometry in EPSG:4326, properties: { name?, detected_on?, confidence? }"
+  },
+  "provenance": null,
+  "features": []
+}

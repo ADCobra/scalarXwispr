@@ -1,0 +1,58 @@
+{
+ "layer": "lst",
+ "units": "degC",
+ "threshold_c": 4.0,
+ "area_median_c": 35.5,
+ "provenance": {
+  "source": "TEST FIXTURE - not real data",
+  "product": "Landsat 8/9 C2 L2 surface temperature (ST_B10)",
+  "scenes": [
+   {
+    "id": "FIXTURE_SCENE_A",
+    "date": "2026-01-01",
+    "cloud_cover": 3
+   },
+   {
+    "id": "FIXTURE_SCENE_B",
+    "date": "2026-01-17",
+    "cloud_cover": 8
+   }
+  ],
+  "processing": "QA_PIXEL mask (fill, dilated cloud, cirrus, cloud, shadow removed); DN*0.00341802+149.0-273.15; per-cell median of a 8x8 pixel (30 m) window per scene, then median across scenes; anomaly = cell median - area median",
+  "script": "scripts/satellite/landsat_lst.py",
+  "generated_at": "2026-11-30T08:39:45+00:00",
+  "notes": "Land surface temperature, not underground fire temperature. Daytime overpass only."
+ },
+ "cells": {
+  "r30c23": {
+   "lst_c": 41.5,
+   "anomaly_c": 6.0,
+   "n_scenes": 2,
+   "thermal_anomaly": true
+  },
+  "r30c24": {
+   "lst_c": 35.0,
+   "anomaly_c": -0.5,
+   "n_scenes": 2,
+   "thermal_anomaly": false
+  },
+  "r31c23": {
+   "lst_c": 35.5,
+   "anomaly_c": 0.0,
+   "n_scenes": 2,
+   "thermal_anomaly": false
+  },
+  "r10c10": {
+   "lst_c": 34.0,
+   "anomaly_c": -1.5,
+   "n_scenes": 1,
+   "thermal_anomaly": false
+  },
+  "r40c40": {
+   "lst_c": 36.0,
+   "anomaly_c": 0.5,
+   "n_scenes": 2,
+   "thermal_anomaly": false
+  }
+ }
+}

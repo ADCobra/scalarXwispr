@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#d9480f">
+  <meta name="theme-color" content="#111111">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/icons/icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <title>Jharia Bol — bolkar khatra report karein</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23d9480f%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22white%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23ffd60a%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%23111111%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="/css/app.css">
 </head>
@@ -18,6 +18,7 @@
     <nav class="nav">
       <a href="#/" data-nav="home">Report</a>
       <a href="#/status" data-nav="status" data-i18n="navStatus">Status</a>
+      <a href="/how" data-i18n="navHow">How it works</a>
       <a href="/officer">Officer</a>
     </nav>
   </header>
@@ -39,6 +40,14 @@
         <p data-i18n="subtitle">Dhuan, aag, daraar, zameen dhansna, garam zameen ya gas.</p>
       </div>
 
+      <ol class="steps-flow" aria-label="How it works">
+        <li><span class="ic">🎙️</span><b data-i18n="how1">Boliye</b><span data-i18n="how1s">Apni bhasha mein</span></li>
+        <li><span class="ic">🔁</span><b data-i18n="how2">Check karein</b><span data-i18n="how2s">Hum padhkar sunaayenge</span></li>
+        <li><span class="ic">🎫</span><b data-i18n="how3">Ticket</b><span data-i18n="how3s">JB number milega</span></li>
+        <li><span class="ic">🚒</span><b data-i18n="how4">Madad aayegi</b><span data-i18n="how4s">Hum haal poochhenge</span></li>
+      </ol>
+      <a class="how-link" href="/how" data-i18n="howMore">Poora tareeka dekhein →</a>
+
       <div id="questionBox" class="question hidden"></div>
 
       <div class="mic-zone">
@@ -52,7 +61,7 @@
 
       <details class="alt" id="typeBox">
         <summary data-i18n="typeInstead">Bol nahi sakte? Yahan likhein (Wispr Flow se bhi bol sakte hain)</summary>
-        <textarea id="typed" placeholder="Jaise: Bokapahari mein school ke peeche daraar se dhuan nikal raha hai"></textarea>
+        <textarea id="typed" data-i18n-ph="typedPh" placeholder="Jaise: Bokapahari mein school ke peeche daraar se dhuan nikal raha hai"></textarea>
         <button class="btn primary block" id="typedSubmit" style="margin-top:8px" data-i18n="send">Aage badhein</button>
       </details>
 
@@ -109,6 +118,8 @@
     </section>
 
     <section id="view-ticket" class="hidden">
+      <div class="area-warn hidden" id="areaWarn" role="alert"></div>
+      <div class="card checkin hidden" id="checkinBox" aria-live="polite"></div>
       <div class="card center" id="ticketCard"></div>
       <button class="btn ghost block" onclick="location.hash='#/'" data-i18n="newReport">Nayi report</button>
     </section>

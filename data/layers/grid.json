@@ -1,0 +1,17 @@
+{
+  "name": "Jharia coalfield analysis grid",
+  "bbox": {
+    "south": 23.67,
+    "north": 23.8,
+    "west": 86.36,
+    "east": 86.48
+  },
+  "cell_m": 250,
+  "origin": "south-west corner; row 0 is the southern row, col 0 the western column",
+  "dlat": 0.0022458,
+  "dlng": 0.0024533,
+  "rows": 58,
+  "cols": 49,
+  "cell_id": "r{row}c{col}",
+  "crs": "EPSG:4326"
+}

@@ -30,6 +30,32 @@ function loadHandWritten() {
   });
 }
 
+function loadCorrections() {
+  const dir = process.env.DATA_DIR || path.join(__dirname, '..', 'storage');
+  const byText = new Map();
+  const add = (text, labels) => {
+    if (!text || !text.trim()) return;
+    byText.set(text.trim(), { text: text.trim(), labels: labels.filter(l => LABELS.includes(l)) });
+  };
+  const dbFile = path.join(dir, 'jharia-bol.db');
+  if (fs.existsSync(dbFile)) {
+    try {
+      const { DatabaseSync } = require('node:sqlite');
+      const db = new DatabaseSync(dbFile);
+      for (const r of db.prepare('SELECT transcript, labels FROM corrections ORDER BY id').all()) add(r.transcript, JSON.parse(r.labels));
+      db.close();
+    } catch {}
+  }
+  const csv = path.join(dir, 'corrections.csv');
+  if (fs.existsSync(csv)) {
+    for (const line of fs.readFileSync(csv, 'utf8').trim().split(/\r?\n/).slice(1)) {
+      const [text, labels = ''] = line.split('|');
+      add(text, labels.split(',').map(x => x.trim()).filter(Boolean));
+    }
+  }
+  return [...byText.values()];
+}
+
 function synth(count) {
   const out = [];
   for (let i = 0; i < count; i++) {
@@ -92,16 +118,21 @@ function evaluate(model, data) {
   return { precision: prec.toFixed(3), recall: rec.toFixed(3), f1: (2 * prec * rec / (prec + rec || 1)).toFixed(3) };
 }
 
+const CORRECTION_WEIGHT = 3;
 const hand = loadHandWritten();
+const corrections = loadCorrections();
+const fromOfficers = Array.from({ length: CORRECTION_WEIGHT }, () => corrections).flat();
 const synthetic = synth(1400);
 const holdout = hand.filter((_, i) => i % 5 === 0);
 const trainSet = [...hand.filter((_, i) => i % 5 !== 0), ...synthetic, ...hand.filter((_, i) => i % 5 !== 0)];
 
-const out = path.join(__dirname, '..', 'lib', 'model.json');
+const out = process.env.MODEL_PATH || path.join(__dirname, '..', 'lib', 'model.json');
 fs.writeFileSync(out, JSON.stringify(train(trainSet)));
 const metrics = evaluate(null, holdout);
 
-const full = train([...hand, ...hand, ...synthetic]);
+const full = train([...hand, ...hand, ...synthetic, ...fromOfficers]);
+full.corrections = corrections.length;
 fs.writeFileSync(out, JSON.stringify(full));
 console.log(`trained on ${full.trainedOn} sentences, vocab ${Object.keys(full.vocab).length}`);
+console.log(`officer corrections used: ${corrections.length}${corrections.length ? ` (each counted ${CORRECTION_WEIGHT}x)` : ''}`);
 console.log(`held-out hand-written sentences (${holdout.length}):`, metrics);

@@ -1,0 +1,6815 @@
+{
+ "layer": "firms",
+ "period": {
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "days": 7
+ },
+ "provenance": {
+  "source": "NASA FIRMS (VIIRS 375 m active fire, near real time, public 7-day regional files)",
+  "product": "VIIRS active fire / thermal anomaly points",
+  "scenes": [
+   {
+    "id": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_South_Asia_7d.csv",
+    "date": "2026-11-23",
+    "points": 0
+   },
+   {
+    "id": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_South_Asia_7d.csv",
+    "date": "2026-11-23",
+    "points": 346
+   },
+   {
+    "id": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_South_Asia_7d.csv",
+    "date": "2026-11-23",
+    "points": 332
+   }
+  ],
+  "processing": "FIRMS public 7-day South Asia CSV files, points outside the AOI box dropped",
+  "script": "scripts/satellite/firms_snapshot.py",
+  "generated_at": "2026-11-30T09:37:40+00:00",
+  "notes": "A dated snapshot. VIIRS pixels are 375 m and miss small or smouldering underground fires; an empty result does not mean no fire."
+ },
+ "points": [
+  {
+   "lat": 23.7829,
+   "lng": 86.38874,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.93,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78227,
+   "lng": 86.39375,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.11,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77912,
+   "lng": 86.38814,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.93,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78102,
+   "lng": 86.37297,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.06,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77597,
+   "lng": 86.38249,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.99,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77282,
+   "lng": 86.40761,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.47,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77471,
+   "lng": 86.36167,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77408,
+   "lng": 86.36674,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76967,
+   "lng": 86.40196,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.47,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76715,
+   "lng": 86.39131,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.18,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77552,
+   "lng": 86.3861,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.88,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77287,
+   "lng": 86.40614,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.94,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77439,
+   "lng": 86.36534,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 4.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77505,
+   "lng": 86.36029,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.33,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76976,
+   "lng": 86.40052,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.7,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75777,
+   "lng": 86.4038,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.92,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75268,
+   "lng": 86.41325,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.12,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75203,
+   "lng": 86.41824,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.12,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73876,
+   "lng": 86.43143,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.92,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72616,
+   "lng": 86.43964,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.71,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72498,
+   "lng": 86.41907,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.59,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72239,
+   "lng": 86.43905,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.03,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71357,
+   "lng": 86.44785,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.16,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71292,
+   "lng": 86.45284,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.16,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7098,
+   "lng": 86.44724,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.16,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68603,
+   "lng": 86.39255,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.07,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68226,
+   "lng": 86.39193,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68162,
+   "lng": 86.39697,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67848,
+   "lng": 86.39132,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67784,
+   "lng": 86.39636,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67721,
+   "lng": 86.40134,
+   "date": "2026-11-23",
+   "time": "1946",
+   "confidence": "nominal",
+   "frp_mw": 2.25,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76369,
+   "lng": 86.40509,
+   "date": "2026-11-24",
+   "time": "0658",
+   "confidence": "nominal",
+   "frp_mw": 10.0,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77554,
+   "lng": 86.39042,
+   "date": "2026-11-24",
+   "time": "0658",
+   "confidence": "low",
+   "frp_mw": 4.83,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77559,
+   "lng": 86.36671,
+   "date": "2026-11-24",
+   "time": "0658",
+   "confidence": "nominal",
+   "frp_mw": 4.22,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77551,
+   "lng": 86.36536,
+   "date": "2026-11-24",
+   "time": "0658",
+   "confidence": "nominal",
+   "frp_mw": 4.64,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77975,
+   "lng": 86.38612,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 3.53,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78129,
+   "lng": 86.36955,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.63,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77945,
+   "lng": 86.3894,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 3.57,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77793,
+   "lng": 86.40564,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.46,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78146,
+   "lng": 86.38881,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 4.56,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78178,
+   "lng": 86.38554,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.74,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77669,
+   "lng": 86.38486,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.74,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7744,
+   "lng": 86.40765,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.96,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76997,
+   "lng": 86.40042,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 2.31,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76964,
+   "lng": 86.40371,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 2.31,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77389,
+   "lng": 86.36114,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.39,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77356,
+   "lng": 86.36446,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.39,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76487,
+   "lng": 86.39979,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 2.31,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76454,
+   "lng": 86.40311,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 2.31,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76715,
+   "lng": 86.37696,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76585,
+   "lng": 86.38998,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 3.09,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76553,
+   "lng": 86.39323,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 3.72,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76011,
+   "lng": 86.39584,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.94,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75978,
+   "lng": 86.39914,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.18,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75945,
+   "lng": 86.40246,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.18,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75306,
+   "lng": 86.41492,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 2.68,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75534,
+   "lng": 86.3919,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.94,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74129,
+   "lng": 86.42976,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.1,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74097,
+   "lng": 86.43302,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.1,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73621,
+   "lng": 86.42913,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.2,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73589,
+   "lng": 86.43237,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.2,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72668,
+   "lng": 86.42129,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.68,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72509,
+   "lng": 86.43755,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 2.45,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72159,
+   "lng": 86.42064,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.68,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71969,
+   "lng": 86.44018,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 3.0,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7165,
+   "lng": 86.42004,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71367,
+   "lng": 86.44927,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.64,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7111,
+   "lng": 86.42262,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71049,
+   "lng": 86.42902,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.21,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68877,
+   "lng": 86.38667,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.97,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68846,
+   "lng": 86.38999,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.02,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68368,
+   "lng": 86.386,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.97,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68337,
+   "lng": 86.38927,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.02,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68306,
+   "lng": 86.39265,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.02,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67797,
+   "lng": 86.39194,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.22,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67765,
+   "lng": 86.39524,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.42,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67735,
+   "lng": 86.39851,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.42,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68535,
+   "lng": 86.3896,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.89,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68501,
+   "lng": 86.39294,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.89,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68026,
+   "lng": 86.38894,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.89,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67993,
+   "lng": 86.39227,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 0.89,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67959,
+   "lng": 86.39559,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.33,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67926,
+   "lng": 86.39882,
+   "date": "2026-11-24",
+   "time": "1925",
+   "confidence": "nominal",
+   "frp_mw": 1.33,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76144,
+   "lng": 86.40521,
+   "date": "2026-11-25",
+   "time": "0639",
+   "confidence": "low",
+   "frp_mw": 4.71,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.67889,
+   "lng": 86.39959,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "low",
+   "frp_mw": 6.59,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68468,
+   "lng": 86.3938,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "low",
+   "frp_mw": 7.62,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.67773,
+   "lng": 86.39807,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "low",
+   "frp_mw": 5.81,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73677,
+   "lng": 86.43486,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "nominal",
+   "frp_mw": 4.89,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.75963,
+   "lng": 86.40628,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "nominal",
+   "frp_mw": 3.63,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76584,
+   "lng": 86.40577,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "low",
+   "frp_mw": 3.63,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77246,
+   "lng": 86.4104,
+   "date": "2026-11-25",
+   "time": "0820",
+   "confidence": "nominal",
+   "frp_mw": 2.43,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78424,
+   "lng": 86.38367,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.62,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77875,
+   "lng": 86.36259,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.41,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77744,
+   "lng": 86.38293,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.72,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77617,
+   "lng": 86.4027,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.38,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76938,
+   "lng": 86.40199,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.38,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76981,
+   "lng": 86.39531,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 6.74,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76344,
+   "lng": 86.38797,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.37,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76303,
+   "lng": 86.39457,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.37,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76259,
+   "lng": 86.40137,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 4.69,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75495,
+   "lng": 86.41415,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.61,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74057,
+   "lng": 86.42577,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.68,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74016,
+   "lng": 86.43239,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.68,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78251,
+   "lng": 86.38432,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78205,
+   "lng": 86.39094,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77715,
+   "lng": 86.36332,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.38,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77434,
+   "lng": 86.40333,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.47,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76755,
+   "lng": 86.4027,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76848,
+   "lng": 86.38939,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.97,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76802,
+   "lng": 86.39598,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76123,
+   "lng": 86.39527,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 3.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75304,
+   "lng": 86.41482,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.9,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73858,
+   "lng": 86.42652,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73813,
+   "lng": 86.4331,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.81,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72413,
+   "lng": 86.43836,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.85,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7187,
+   "lng": 86.41789,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71737,
+   "lng": 86.43765,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.85,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68657,
+   "lng": 86.38764,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.28,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67979,
+   "lng": 86.38691,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.28,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67934,
+   "lng": 86.39377,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 1.28,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68442,
+   "lng": 86.38937,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.9,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67715,
+   "lng": 86.39546,
+   "date": "2026-11-25",
+   "time": "1908",
+   "confidence": "nominal",
+   "frp_mw": 2.13,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77321,
+   "lng": 86.40582,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 3.59,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78149,
+   "lng": 86.37087,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 1.31,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77786,
+   "lng": 86.36065,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76855,
+   "lng": 86.39995,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.17,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76752,
+   "lng": 86.40427,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76912,
+   "lng": 86.37204,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 1.33,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76388,
+   "lng": 86.39407,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.17,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76285,
+   "lng": 86.3984,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.17,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76183,
+   "lng": 86.4027,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75612,
+   "lng": 86.40124,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 0.79,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73738,
+   "lng": 86.42889,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 3.17,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73632,
+   "lng": 86.43332,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 3.84,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71497,
+   "lng": 86.4463,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.46,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70924,
+   "lng": 86.44481,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 1.0,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73676,
+   "lng": 86.43087,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 3.85,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7145,
+   "lng": 86.44827,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71497,
+   "lng": 86.42025,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 0.96,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70878,
+   "lng": 86.44674,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 1.12,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68588,
+   "lng": 86.3891,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.81,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68487,
+   "lng": 86.39336,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67915,
+   "lng": 86.39193,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67813,
+   "lng": 86.39622,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67708,
+   "lng": 86.4007,
+   "date": "2026-11-25",
+   "time": "2048",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67602,
+   "lng": 86.39761,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "low",
+   "frp_mw": 9.8,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73618,
+   "lng": 86.43709,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "nominal",
+   "frp_mw": 4.54,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73563,
+   "lng": 86.4319,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "nominal",
+   "frp_mw": 4.54,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76052,
+   "lng": 86.40265,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "nominal",
+   "frp_mw": 12.27,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76569,
+   "lng": 86.4072,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "low",
+   "frp_mw": 5.37,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76502,
+   "lng": 86.40515,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "nominal",
+   "frp_mw": 9.48,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77477,
+   "lng": 86.40916,
+   "date": "2026-11-26",
+   "time": "0802",
+   "confidence": "low",
+   "frp_mw": 2.31,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78178,
+   "lng": 86.38888,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.32,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78088,
+   "lng": 86.39339,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.33,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7739,
+   "lng": 86.40584,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77749,
+   "lng": 86.38789,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.73,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77302,
+   "lng": 86.41026,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.32,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77766,
+   "lng": 86.36469,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.61,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77051,
+   "lng": 86.40039,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76962,
+   "lng": 86.40485,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.54,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76534,
+   "lng": 86.40382,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.75,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77339,
+   "lng": 86.36369,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.04,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76712,
+   "lng": 86.39492,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.87,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76623,
+   "lng": 86.39938,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.75,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76105,
+   "lng": 86.40281,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.75,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76284,
+   "lng": 86.39394,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.87,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76194,
+   "lng": 86.39838,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.75,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75676,
+   "lng": 86.40184,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.08,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73756,
+   "lng": 86.43022,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 4.28,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73664,
+   "lng": 86.43473,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 4.28,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72284,
+   "lng": 86.43622,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71671,
+   "lng": 86.44418,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.48,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7158,
+   "lng": 86.44868,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.48,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71699,
+   "lng": 86.42072,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 0.92,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71607,
+   "lng": 86.42526,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.06,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71149,
+   "lng": 86.44769,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.36,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68724,
+   "lng": 86.39037,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.99,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68634,
+   "lng": 86.39473,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.99,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68204,
+   "lng": 86.39378,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.99,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68113,
+   "lng": 86.39822,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.48,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.69003,
+   "lng": 86.38905,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.36,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68487,
+   "lng": 86.39246,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.93,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68575,
+   "lng": 86.38805,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.52,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67969,
+   "lng": 86.39594,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.93,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68057,
+   "lng": 86.3915,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.93,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67879,
+   "lng": 86.40044,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.95,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67539,
+   "lng": 86.39498,
+   "date": "2026-11-26",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.27,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67681,
+   "lng": 86.39848,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 6.45,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68324,
+   "lng": 86.39311,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 3.51,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68674,
+   "lng": 86.39256,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 3.51,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73605,
+   "lng": 86.43369,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 9.85,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7572,
+   "lng": 86.40421,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 2.42,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7607,
+   "lng": 86.40365,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 2.42,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76477,
+   "lng": 86.40733,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 3.9,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7642,
+   "lng": 86.40309,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 3.9,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76771,
+   "lng": 86.40255,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 3.9,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77235,
+   "lng": 86.41048,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 4.61,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77308,
+   "lng": 86.36264,
+   "date": "2026-11-27",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 3.25,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78938,
+   "lng": 86.37143,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 0.48,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78263,
+   "lng": 86.39059,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.35,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77925,
+   "lng": 86.38991,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.35,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78195,
+   "lng": 86.37405,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.29,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77993,
+   "lng": 86.38594,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.35,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77588,
+   "lng": 86.40979,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.04,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7725,
+   "lng": 86.40911,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 3.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77655,
+   "lng": 86.38526,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.98,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77654,
+   "lng": 86.36478,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.82,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77047,
+   "lng": 86.40051,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.75,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77316,
+   "lng": 86.36411,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.82,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76641,
+   "lng": 86.4038,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77383,
+   "lng": 86.36015,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.82,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76708,
+   "lng": 86.39983,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76303,
+   "lng": 86.40311,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76506,
+   "lng": 86.39122,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.02,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76438,
+   "lng": 86.39519,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.02,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7637,
+   "lng": 86.39915,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75965,
+   "lng": 86.40244,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.65,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.761,
+   "lng": 86.39452,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.66,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76032,
+   "lng": 86.39848,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.65,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75627,
+   "lng": 86.40179,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.65,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75356,
+   "lng": 86.41767,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75018,
+   "lng": 86.41699,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.45,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7373,
+   "lng": 86.43091,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.41,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73661,
+   "lng": 86.4349,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 4.37,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73798,
+   "lng": 86.42693,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.41,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72239,
+   "lng": 86.43618,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.34,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71832,
+   "lng": 86.43948,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.13,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71764,
+   "lng": 86.44346,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.13,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71699,
+   "lng": 86.42688,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.18,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71357,
+   "lng": 86.44678,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.59,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71288,
+   "lng": 86.45076,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.59,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71429,
+   "lng": 86.42221,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71018,
+   "lng": 86.44611,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.94,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71091,
+   "lng": 86.42152,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70953,
+   "lng": 86.42951,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 0.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.69253,
+   "lng": 86.40247,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 0.73,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.69116,
+   "lng": 86.38988,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.63,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68711,
+   "lng": 86.39317,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.61,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68778,
+   "lng": 86.38922,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.6844,
+   "lng": 86.38856,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68373,
+   "lng": 86.39251,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.61,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68305,
+   "lng": 86.39647,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.61,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67967,
+   "lng": 86.39581,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68034,
+   "lng": 86.39184,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.679,
+   "lng": 86.39978,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.45,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67629,
+   "lng": 86.39514,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67561,
+   "lng": 86.39912,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.45,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67493,
+   "lng": 86.40311,
+   "date": "2026-11-27",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.45,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71226,
+   "lng": 86.45167,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "low",
+   "frp_mw": 4.66,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73737,
+   "lng": 86.43447,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "nominal",
+   "frp_mw": 7.85,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.75989,
+   "lng": 86.40134,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "low",
+   "frp_mw": 4.4,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76072,
+   "lng": 86.40192,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "low",
+   "frp_mw": 6.72,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76478,
+   "lng": 86.40525,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "nominal",
+   "frp_mw": 8.81,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76816,
+   "lng": 86.40459,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77221,
+   "lng": 86.40792,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77972,
+   "lng": 86.39002,
+   "date": "2026-11-28",
+   "time": "0724",
+   "confidence": "low",
+   "frp_mw": 4.13,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78242,
+   "lng": 86.38992,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.97,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77892,
+   "lng": 86.38934,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.97,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78131,
+   "lng": 86.37227,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.1,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77654,
+   "lng": 86.40633,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77304,
+   "lng": 86.40573,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.47,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77602,
+   "lng": 86.3845,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.51,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77245,
+   "lng": 86.41,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.84,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7755,
+   "lng": 86.36256,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 4.53,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7749,
+   "lng": 86.36684,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.58,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77015,
+   "lng": 86.40089,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.47,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76955,
+   "lng": 86.40516,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.47,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76605,
+   "lng": 86.40458,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.15,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76784,
+   "lng": 86.39181,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.57,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76665,
+   "lng": 86.40031,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.15,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76256,
+   "lng": 86.40401,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.15,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76434,
+   "lng": 86.39122,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.57,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76375,
+   "lng": 86.39546,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.57,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76315,
+   "lng": 86.39973,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.15,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75966,
+   "lng": 86.39914,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.08,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75906,
+   "lng": 86.40341,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.08,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75676,
+   "lng": 86.39429,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.67,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75379,
+   "lng": 86.41559,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.06,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7503,
+   "lng": 86.41501,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.02,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74037,
+   "lng": 86.43501,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.53,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73746,
+   "lng": 86.43019,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.53,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73688,
+   "lng": 86.43442,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.53,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73805,
+   "lng": 86.42595,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 0.62,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72582,
+   "lng": 86.4369,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.07,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72523,
+   "lng": 86.44115,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.07,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72467,
+   "lng": 86.41937,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.63,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72233,
+   "lng": 86.43632,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.07,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71825,
+   "lng": 86.43999,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.5,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71766,
+   "lng": 86.44421,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.42,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71769,
+   "lng": 86.41822,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.48,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71652,
+   "lng": 86.42665,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 0.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71359,
+   "lng": 86.44787,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.42,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71301,
+   "lng": 86.4521,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.61,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71361,
+   "lng": 86.42186,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.11,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7101,
+   "lng": 86.44727,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.05,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70895,
+   "lng": 86.42973,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.64,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68861,
+   "lng": 86.38899,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.688,
+   "lng": 86.39326,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68451,
+   "lng": 86.39268,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68511,
+   "lng": 86.38839,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.24,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68162,
+   "lng": 86.38781,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 0.82,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68042,
+   "lng": 86.39635,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.22,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67752,
+   "lng": 86.39149,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 0.82,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67692,
+   "lng": 86.39574,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.22,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67633,
+   "lng": 86.39997,
+   "date": "2026-11-28",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.22,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68574,
+   "lng": 86.39254,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "low",
+   "frp_mw": 3.8,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76499,
+   "lng": 86.40736,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "nominal",
+   "frp_mw": 5.8,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76411,
+   "lng": 86.4028,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "nominal",
+   "frp_mw": 9.75,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76167,
+   "lng": 86.40485,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "nominal",
+   "frp_mw": 5.16,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76595,
+   "lng": 86.40382,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "nominal",
+   "frp_mw": 5.16,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77703,
+   "lng": 86.39192,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "low",
+   "frp_mw": 7.49,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7716,
+   "lng": 86.36489,
+   "date": "2026-11-29",
+   "time": "0705",
+   "confidence": "low",
+   "frp_mw": 4.32,
+   "satellite": "N20",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78275,
+   "lng": 86.38567,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.28,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78221,
+   "lng": 86.39083,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77815,
+   "lng": 86.38503,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.72,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77761,
+   "lng": 86.39018,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.11,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77598,
+   "lng": 86.40563,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.83,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77574,
+   "lng": 86.36349,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 4.59,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77355,
+   "lng": 86.38435,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.72,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77192,
+   "lng": 86.3998,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.83,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76678,
+   "lng": 86.4044,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.29,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76841,
+   "lng": 86.38883,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76787,
+   "lng": 86.394,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76732,
+   "lng": 86.39917,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.29,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76327,
+   "lng": 86.39334,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.77,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76272,
+   "lng": 86.39854,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.29,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76217,
+   "lng": 86.40379,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.29,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75758,
+   "lng": 86.40313,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.37,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7519,
+   "lng": 86.41289,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.39,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75136,
+   "lng": 86.41802,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.58,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74058,
+   "lng": 86.43213,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.08,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76397,
+   "lng": 86.39201,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.71,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76339,
+   "lng": 86.39719,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.71,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7628,
+   "lng": 86.40242,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.21,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75879,
+   "lng": 86.39655,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.71,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75821,
+   "lng": 86.40176,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.21,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75188,
+   "lng": 86.41667,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 4.03,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.741,
+   "lng": 86.43076,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.27,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73641,
+   "lng": 86.43015,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.27,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7261,
+   "lng": 86.43916,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.0,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72152,
+   "lng": 86.43853,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71637,
+   "lng": 86.44305,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71581,
+   "lng": 86.44819,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.42,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71403,
+   "lng": 86.42186,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.04,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68465,
+   "lng": 86.39169,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.92,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67949,
+   "lng": 86.39626,
+   "date": "2026-11-29",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 4.33,
+   "satellite": "N20",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7784,
+   "lng": 86.3903,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 3.47,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77468,
+   "lng": 86.40752,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.63,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76992,
+   "lng": 86.40632,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76638,
+   "lng": 86.39946,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76516,
+   "lng": 86.40511,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7604,
+   "lng": 86.40391,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.09,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75562,
+   "lng": 86.40276,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.09,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.779,
+   "lng": 86.3901,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.34,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77064,
+   "lng": 86.40616,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.52,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76706,
+   "lng": 86.39927,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 3.7,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76588,
+   "lng": 86.40493,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.52,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76112,
+   "lng": 86.40372,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.44,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75635,
+   "lng": 86.40255,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.44,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73954,
+   "lng": 86.43467,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73477,
+   "lng": 86.43346,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 6.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.712,
+   "lng": 86.44592,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.61,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71077,
+   "lng": 86.45166,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 2.7,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68841,
+   "lng": 86.39147,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 1.5,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68364,
+   "lng": 86.39033,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 3.13,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68242,
+   "lng": 86.39595,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 3.72,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67765,
+   "lng": 86.3948,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 3.72,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.6764,
+   "lng": 86.40057,
+   "date": "2026-11-23",
+   "time": "2027",
+   "confidence": "nominal",
+   "frp_mw": 3.72,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.6776,
+   "lng": 86.39754,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 9.52,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68457,
+   "lng": 86.39133,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 7.33,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.6842,
+   "lng": 86.3941,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 9.86,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73556,
+   "lng": 86.43328,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 5.46,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73938,
+   "lng": 86.43271,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 5.46,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.75909,
+   "lng": 86.40361,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 7.04,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76291,
+   "lng": 86.40303,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 7.14,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76672,
+   "lng": 86.40248,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "low",
+   "frp_mw": 7.14,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77367,
+   "lng": 86.36503,
+   "date": "2026-11-24",
+   "time": "0741",
+   "confidence": "nominal",
+   "frp_mw": 5.95,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7828,
+   "lng": 86.37579,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78032,
+   "lng": 86.38959,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 3.9,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77337,
+   "lng": 86.4073,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77919,
+   "lng": 86.37502,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.71,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7767,
+   "lng": 86.38882,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77723,
+   "lng": 86.36508,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77058,
+   "lng": 86.40194,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.21,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76975,
+   "lng": 86.40653,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.23,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77362,
+   "lng": 86.3643,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 5.13,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76613,
+   "lng": 86.40575,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 4.61,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7728,
+   "lng": 86.36888,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.29,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7678,
+   "lng": 86.39656,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76696,
+   "lng": 86.40116,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76252,
+   "lng": 86.40498,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 4.61,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76836,
+   "lng": 86.3727,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.29,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76418,
+   "lng": 86.39579,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76335,
+   "lng": 86.40038,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7589,
+   "lng": 86.40421,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76307,
+   "lng": 86.38119,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.44,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76056,
+   "lng": 86.39502,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.01,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75973,
+   "lng": 86.39962,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.01,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75528,
+   "lng": 86.40345,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75277,
+   "lng": 86.4173,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.88,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73853,
+   "lng": 86.43354,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 4.13,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7349,
+   "lng": 86.43276,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 4.13,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72234,
+   "lng": 86.4397,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.18,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71424,
+   "lng": 86.4428,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71254,
+   "lng": 86.45206,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.94,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71401,
+   "lng": 86.42352,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.98,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70975,
+   "lng": 86.44666,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71405,
+   "lng": 86.42145,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.16,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70909,
+   "lng": 86.4493,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.32,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68559,
+   "lng": 86.39136,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.95,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68476,
+   "lng": 86.39594,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 2.95,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68114,
+   "lng": 86.39518,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 3.0,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68031,
+   "lng": 86.39982,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.95,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67752,
+   "lng": 86.39442,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 3.0,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67669,
+   "lng": 86.39906,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.95,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67585,
+   "lng": 86.4037,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.95,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67306,
+   "lng": 86.39832,
+   "date": "2026-11-24",
+   "time": "2010",
+   "confidence": "nominal",
+   "frp_mw": 1.96,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67813,
+   "lng": 86.39646,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 8.57,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68507,
+   "lng": 86.39105,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "low",
+   "frp_mw": 4.99,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.71668,
+   "lng": 86.4428,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 2.82,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.71381,
+   "lng": 86.42416,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "low",
+   "frp_mw": 1.96,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73581,
+   "lng": 86.4355,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "low",
+   "frp_mw": 5.23,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73909,
+   "lng": 86.43491,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 4.62,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.75321,
+   "lng": 86.41702,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "low",
+   "frp_mw": 2.88,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.75805,
+   "lng": 86.40463,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 3.14,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76134,
+   "lng": 86.40403,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 4.29,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76076,
+   "lng": 86.4003,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 6.62,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76519,
+   "lng": 86.40717,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 4.29,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76462,
+   "lng": 86.40343,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 4.29,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7679,
+   "lng": 86.40283,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 3.6,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77233,
+   "lng": 86.4097,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 2.15,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77061,
+   "lng": 86.39851,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 6.76,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77562,
+   "lng": 86.4091,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 2.28,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77931,
+   "lng": 86.38925,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 4.45,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77528,
+   "lng": 86.36312,
+   "date": "2026-11-25",
+   "time": "0722",
+   "confidence": "nominal",
+   "frp_mw": 5.6,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78052,
+   "lng": 86.3898,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.91,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78279,
+   "lng": 86.3746,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77721,
+   "lng": 86.38921,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.91,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77438,
+   "lng": 86.4082,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.79,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77948,
+   "lng": 86.37401,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.01,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77107,
+   "lng": 86.40761,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.87,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7773,
+   "lng": 86.36581,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.07,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77447,
+   "lng": 86.38483,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.05,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77399,
+   "lng": 86.36523,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.07,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76832,
+   "lng": 86.40322,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.77,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77456,
+   "lng": 86.36143,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.07,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76946,
+   "lng": 86.39563,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.09,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76775,
+   "lng": 86.40702,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.87,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76501,
+   "lng": 86.40264,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76444,
+   "lng": 86.40645,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.44,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76615,
+   "lng": 86.39504,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.35,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7617,
+   "lng": 86.40205,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76453,
+   "lng": 86.38307,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.08,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76283,
+   "lng": 86.39445,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.35,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76227,
+   "lng": 86.39825,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76113,
+   "lng": 86.40586,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 3.44,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75896,
+   "lng": 86.39767,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.59,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75839,
+   "lng": 86.40147,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.59,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75782,
+   "lng": 86.40527,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.2,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75281,
+   "lng": 86.41607,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.21,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75451,
+   "lng": 86.40469,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.2,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7495,
+   "lng": 86.41549,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 0.73,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74006,
+   "lng": 86.43328,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.68,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73675,
+   "lng": 86.43269,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.68,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73731,
+   "lng": 86.4289,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.08,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73619,
+   "lng": 86.43648,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.68,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72551,
+   "lng": 86.43911,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.66,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72448,
+   "lng": 86.42337,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.5,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7222,
+   "lng": 86.43852,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.66,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71832,
+   "lng": 86.44173,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.05,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71786,
+   "lng": 86.4222,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.47,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71444,
+   "lng": 86.44493,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71387,
+   "lng": 86.44872,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7133,
+   "lng": 86.45251,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.06,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71455,
+   "lng": 86.42161,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.54,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71056,
+   "lng": 86.44814,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.07,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68875,
+   "lng": 86.38982,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.44,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68487,
+   "lng": 86.39304,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.82,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68544,
+   "lng": 86.38923,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.34,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68099,
+   "lng": 86.39625,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 2.82,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67768,
+   "lng": 86.39566,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 4.26,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67711,
+   "lng": 86.39944,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.81,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67881,
+   "lng": 86.38805,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 0.51,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67654,
+   "lng": 86.40323,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.81,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67323,
+   "lng": 86.40264,
+   "date": "2026-11-25",
+   "time": "1951",
+   "confidence": "nominal",
+   "frp_mw": 1.81,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76341,
+   "lng": 86.40375,
+   "date": "2026-11-26",
+   "time": "0703",
+   "confidence": "nominal",
+   "frp_mw": 14.09,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76726,
+   "lng": 86.40289,
+   "date": "2026-11-26",
+   "time": "0703",
+   "confidence": "nominal",
+   "frp_mw": 8.93,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77213,
+   "lng": 86.4074,
+   "date": "2026-11-26",
+   "time": "0703",
+   "confidence": "nominal",
+   "frp_mw": 3.82,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78171,
+   "lng": 86.39025,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.58,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78123,
+   "lng": 86.39424,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.03,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7776,
+   "lng": 86.38966,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.58,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77523,
+   "lng": 86.40971,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.22,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77951,
+   "lng": 86.37352,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.31,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77636,
+   "lng": 86.36485,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.62,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77397,
+   "lng": 86.38504,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.34,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77113,
+   "lng": 86.40913,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.3,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77224,
+   "lng": 86.3643,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.62,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7675,
+   "lng": 86.4045,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.15,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76798,
+   "lng": 86.40047,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.15,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7634,
+   "lng": 86.40395,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 4.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76482,
+   "lng": 86.39185,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.34,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76435,
+   "lng": 86.39586,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.34,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76292,
+   "lng": 86.408,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.3,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75978,
+   "lng": 86.39931,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 4.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7593,
+   "lng": 86.40335,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 4.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75332,
+   "lng": 86.41879,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.47,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74923,
+   "lng": 86.4182,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.47,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73917,
+   "lng": 86.43295,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.93,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73554,
+   "lng": 86.42838,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.64,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73508,
+   "lng": 86.43237,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.64,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72597,
+   "lng": 86.43916,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72373,
+   "lng": 86.42261,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.47,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72188,
+   "lng": 86.43858,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71963,
+   "lng": 86.42203,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.06,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71733,
+   "lng": 86.44199,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.76,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71687,
+   "lng": 86.44598,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.76,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71553,
+   "lng": 86.42146,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.06,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71508,
+   "lng": 86.42542,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.65,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71232,
+   "lng": 86.44937,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.55,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71186,
+   "lng": 86.45337,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.55,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71806,
+   "lng": 86.43907,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 0.93,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71758,
+   "lng": 86.44306,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 3.25,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71592,
+   "lng": 86.42253,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71252,
+   "lng": 86.45043,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.77,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71182,
+   "lng": 86.42198,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.05,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70843,
+   "lng": 86.44985,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.07,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70677,
+   "lng": 86.42932,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68653,
+   "lng": 86.38992,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.98,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68604,
+   "lng": 86.394,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 1.98,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67833,
+   "lng": 86.38874,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.68,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67737,
+   "lng": 86.3968,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.67,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67689,
+   "lng": 86.40076,
+   "date": "2026-11-26",
+   "time": "1932",
+   "confidence": "nominal",
+   "frp_mw": 2.67,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73851,
+   "lng": 86.43377,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 4.73,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.75095,
+   "lng": 86.4164,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 3.09,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76488,
+   "lng": 86.40575,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 7.69,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77001,
+   "lng": 86.4044,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 3.43,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76626,
+   "lng": 86.40715,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 4.86,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76548,
+   "lng": 86.40368,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 4.86,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77217,
+   "lng": 86.40929,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 3.03,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77863,
+   "lng": 86.38973,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 5.12,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77321,
+   "lng": 86.36561,
+   "date": "2026-11-27",
+   "time": "0646",
+   "confidence": "nominal",
+   "frp_mw": 3.96,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77919,
+   "lng": 86.39132,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 5.02,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77953,
+   "lng": 86.38731,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77566,
+   "lng": 86.36629,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.776,
+   "lng": 86.3622,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.74,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77396,
+   "lng": 86.38663,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77228,
+   "lng": 86.40676,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.84,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77193,
+   "lng": 86.41088,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.84,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78031,
+   "lng": 86.38844,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.51,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77995,
+   "lng": 86.39243,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.41,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77292,
+   "lng": 86.4079,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.2,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77696,
+   "lng": 86.36339,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77658,
+   "lng": 86.36749,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.56,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77475,
+   "lng": 86.38778,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.72,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76773,
+   "lng": 86.40322,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 6.48,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77137,
+   "lng": 86.36284,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.49,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.771,
+   "lng": 86.36694,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.56,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76736,
+   "lng": 86.40733,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.2,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76216,
+   "lng": 86.40268,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 7.09,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76326,
+   "lng": 86.39047,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76289,
+   "lng": 86.39449,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.86,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76179,
+   "lng": 86.40678,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.06,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75623,
+   "lng": 86.40611,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.06,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.74959,
+   "lng": 86.41758,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.46,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73705,
+   "lng": 86.4323,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 4.52,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7367,
+   "lng": 86.43628,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.61,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72524,
+   "lng": 86.43911,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.9,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71934,
+   "lng": 86.44253,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.57,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71554,
+   "lng": 86.42183,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.4,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.69016,
+   "lng": 86.39064,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.04,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68912,
+   "lng": 86.40287,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 0.67,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.6846,
+   "lng": 86.38998,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68425,
+   "lng": 86.39417,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67904,
+   "lng": 86.38934,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67834,
+   "lng": 86.39752,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.45,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67801,
+   "lng": 86.40151,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.45,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68977,
+   "lng": 86.4023,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.22,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68496,
+   "lng": 86.39358,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 3.46,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67978,
+   "lng": 86.38882,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 2.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67902,
+   "lng": 86.397,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.91,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67866,
+   "lng": 86.40099,
+   "date": "2026-11-27",
+   "time": "1912",
+   "confidence": "nominal",
+   "frp_mw": 1.91,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77388,
+   "lng": 86.41078,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 7.76,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76213,
+   "lng": 86.39983,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 4.33,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76035,
+   "lng": 86.40662,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 4.33,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73935,
+   "lng": 86.43069,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 6.14,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73748,
+   "lng": 86.43775,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 6.12,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77382,
+   "lng": 86.41084,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 2.96,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76204,
+   "lng": 86.39982,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 9.22,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7603,
+   "lng": 86.40662,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 5.55,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73947,
+   "lng": 86.43071,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 2.97,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73765,
+   "lng": 86.43778,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 2.97,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68393,
+   "lng": 86.39089,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 5.59,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68215,
+   "lng": 86.39769,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 4.26,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67532,
+   "lng": 86.39581,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 4.26,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68379,
+   "lng": 86.39292,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 5.34,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67519,
+   "lng": 86.39797,
+   "date": "2026-11-27",
+   "time": "2053",
+   "confidence": "nominal",
+   "frp_mw": 5.28,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68015,
+   "lng": 86.39476,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "low",
+   "frp_mw": 8.06,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68583,
+   "lng": 86.3941,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "low",
+   "frp_mw": 4.18,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68549,
+   "lng": 86.39005,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "low",
+   "frp_mw": 4.18,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73492,
+   "lng": 86.43139,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "nominal",
+   "frp_mw": 6.84,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76114,
+   "lng": 86.40284,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "nominal",
+   "frp_mw": 9.24,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73757,
+   "lng": 86.43176,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "nominal",
+   "frp_mw": 7.13,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76397,
+   "lng": 86.40309,
+   "date": "2026-11-28",
+   "time": "0805",
+   "confidence": "nominal",
+   "frp_mw": 9.78,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77184,
+   "lng": 86.40909,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 5.99,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77982,
+   "lng": 86.37337,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.37,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77618,
+   "lng": 86.3649,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.91,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76819,
+   "lng": 86.40063,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.97,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7674,
+   "lng": 86.40417,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.97,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76217,
+   "lng": 86.40275,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 3.99,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76375,
+   "lng": 86.39568,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.79,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76138,
+   "lng": 86.40627,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.93,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75692,
+   "lng": 86.40141,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 3.99,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75613,
+   "lng": 86.40494,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.93,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73835,
+   "lng": 86.43459,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 5.3,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7331,
+   "lng": 86.4332,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.72423,
+   "lng": 86.42325,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.59,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71328,
+   "lng": 86.447,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.7,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71246,
+   "lng": 86.45058,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.7,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70721,
+   "lng": 86.44921,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.15,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7145,
+   "lng": 86.42261,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.06,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.70895,
+   "lng": 86.44786,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 1.76,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68784,
+   "lng": 86.39256,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68258,
+   "lng": 86.39124,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.6818,
+   "lng": 86.39473,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.08,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68101,
+   "lng": 86.3983,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.08,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67575,
+   "lng": 86.39701,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.32,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67654,
+   "lng": 86.39343,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 2.32,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67493,
+   "lng": 86.40066,
+   "date": "2026-11-28",
+   "time": "2033",
+   "confidence": "nominal",
+   "frp_mw": 3.07,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67979,
+   "lng": 86.39505,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "nominal",
+   "frp_mw": 4.51,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.68397,
+   "lng": 86.39445,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "nominal",
+   "frp_mw": 4.51,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.71179,
+   "lng": 86.45024,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "low",
+   "frp_mw": 7.23,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.73632,
+   "lng": 86.43484,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "nominal",
+   "frp_mw": 9.69,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76284,
+   "lng": 86.4054,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "nominal",
+   "frp_mw": 4.82,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76237,
+   "lng": 86.40126,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "low",
+   "frp_mw": 10.21,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.76703,
+   "lng": 86.40485,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "nominal",
+   "frp_mw": 4.82,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.77171,
+   "lng": 86.40845,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "nominal",
+   "frp_mw": 6.98,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.7748,
+   "lng": 86.36129,
+   "date": "2026-11-29",
+   "time": "0748",
+   "confidence": "low",
+   "frp_mw": 5.74,
+   "satellite": "N21",
+   "daynight": "D"
+  },
+  {
+   "lat": 23.78322,
+   "lng": 86.37557,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 0.46,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.78042,
+   "lng": 86.39033,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77971,
+   "lng": 86.39404,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.43,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77296,
+   "lng": 86.40798,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.94,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77929,
+   "lng": 86.3747,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.02,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77649,
+   "lng": 86.38945,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.96,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76973,
+   "lng": 86.40342,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.94,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76903,
+   "lng": 86.40707,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.94,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77354,
+   "lng": 86.36189,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.67,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7658,
+   "lng": 86.40251,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 3.31,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7651,
+   "lng": 86.40617,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 3.31,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.77284,
+   "lng": 86.36555,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.35,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76721,
+   "lng": 86.39514,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.17,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7665,
+   "lng": 86.39883,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.17,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76187,
+   "lng": 86.40162,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 3.31,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76117,
+   "lng": 86.40529,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 3.31,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76327,
+   "lng": 86.39426,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.17,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.76257,
+   "lng": 86.39795,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.17,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75793,
+   "lng": 86.40075,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.82,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75723,
+   "lng": 86.40441,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.82,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7547,
+   "lng": 86.3962,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.75,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.75046,
+   "lng": 86.41835,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.74,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.739,
+   "lng": 86.4352,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.37,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73506,
+   "lng": 86.43432,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 5.27,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.73578,
+   "lng": 86.43058,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.42,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7218,
+   "lng": 86.43906,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.05,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71713,
+   "lng": 86.44189,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.18,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71606,
+   "lng": 86.42618,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.5,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71174,
+   "lng": 86.44845,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 3.36,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71102,
+   "lng": 86.45216,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.71285,
+   "lng": 86.42152,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.94,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.7078,
+   "lng": 86.44756,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 0.79,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68652,
+   "lng": 86.39351,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.61,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68721,
+   "lng": 86.38985,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.27,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68328,
+   "lng": 86.38898,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.11,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68258,
+   "lng": 86.39263,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.25,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.68189,
+   "lng": 86.39632,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.25,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67795,
+   "lng": 86.39546,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.25,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67724,
+   "lng": 86.39919,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.22,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67653,
+   "lng": 86.40292,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 2.22,
+   "satellite": "N21",
+   "daynight": "N"
+  },
+  {
+   "lat": 23.67329,
+   "lng": 86.39834,
+   "date": "2026-11-29",
+   "time": "2016",
+   "confidence": "nominal",
+   "frp_mw": 1.78,
+   "satellite": "N21",
+   "daynight": "N"
+  }
+ ]
+}

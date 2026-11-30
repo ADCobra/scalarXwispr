@@ -4,13 +4,16 @@ const { parse } = require('../lib/parser');
 const classifier = require('../lib/classifier');
 
 const LABELS = ['smoke', 'fire', 'crack', 'subsidence', 'heat', 'gas'];
-const rows = fs.readFileSync(path.join(__dirname, '..', 'data', 'eval-sentences.csv'), 'utf8')
-  .trim().split('\n').slice(1).map(l => {
-    const [text, labels = ''] = l.split('|');
-    return { text, labels: labels.split(',').map(s => s.trim()).filter(Boolean) };
-  });
 
-function score(name, predictFn) {
+function loadRows() {
+  return fs.readFileSync(path.join(__dirname, '..', 'data', 'eval-sentences.csv'), 'utf8')
+    .trim().split('\n').slice(1).map(l => {
+      const [text, labels = ''] = l.split('|');
+      return { text, labels: labels.split(',').map(s => s.trim()).filter(Boolean) };
+    });
+}
+
+function score(rows, name, predictFn, quiet) {
   const per = Object.fromEntries(LABELS.map(l => [l, { tp: 0, fp: 0, fn: 0 }]));
   let exact = 0;
   for (const r of rows) {
@@ -26,16 +29,28 @@ function score(name, predictFn) {
     const p = c.tp / (c.tp + c.fp || 1), r = c.tp / (c.tp + c.fn || 1);
     return { precision: +p.toFixed(2), recall: +r.toFixed(2), f1: +(2 * p * r / (p + r || 1)).toFixed(2) };
   };
-  console.log(`\n${name}: ${exact}/${rows.length} sentences fully correct (${Math.round(exact / rows.length * 100)}%)`);
-  console.table(Object.fromEntries([...LABELS.map(l => [l, f(per[l])]), ['overall', f(sum)]]));
+  if (!quiet) {
+    console.log(`\n${name}: ${exact}/${rows.length} sentences fully correct (${Math.round(exact / rows.length * 100)}%)`);
+    console.table(Object.fromEntries([...LABELS.map(l => [l, f(per[l])]), ['overall', f(sum)]]));
+  }
   return { exact, total: rows.length, ...f(sum) };
 }
 
-console.log(`Evaluating on ${rows.length} sentences in data/eval-sentences.csv (never used for training)`);
-const rulesOnly = score('Keyword rules only', t => parse(t).signals.rules);
-const modelOnly = score('Trained model only (p > 0.5)', t => Object.entries(classifier.predict(t)).filter(([, p]) => p > 0.5).map(([l]) => l));
-const combined = score('Jharia Bol parser (rules + model vote)', t => parse(t).hazards);
-
-if (process.argv.includes('--json')) {
-  fs.writeFileSync(path.join(__dirname, '..', 'data', 'eval-results.json'), JSON.stringify({ rulesOnly, modelOnly, combined, at: new Date().toISOString() }, null, 2));
+function evaluate({ quiet = false } = {}) {
+  const rows = loadRows();
+  if (!quiet) console.log(`Evaluating on ${rows.length} sentences in data/eval-sentences.csv (never used for training)`);
+  return {
+    rulesOnly: score(rows, 'Keyword rules only', t => parse(t).signals.rules, quiet),
+    modelOnly: score(rows, 'Trained model only (p > 0.5)', t => Object.entries(classifier.predict(t)).filter(([, p]) => p > 0.5).map(([l]) => l), quiet),
+    combined: score(rows, 'Jharia Bol parser (rules + model vote)', t => parse(t).hazards, quiet)
+  };
 }
+
+if (require.main === module) {
+  const results = evaluate();
+  if (process.argv.includes('--json')) {
+    fs.writeFileSync(path.join(__dirname, '..', 'data', 'eval-results.json'), JSON.stringify({ ...results, at: new Date().toISOString() }, null, 2));
+  }
+}
+
+module.exports = { evaluate };

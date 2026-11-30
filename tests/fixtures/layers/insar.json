@@ -1,0 +1,55 @@
+{
+ "layer": "insar",
+ "units": "mm/yr (line of sight)",
+ "period": {
+  "start": "2026-01-01",
+  "end": "2026-02-18",
+  "pairs": 4
+ },
+ "min_coherence": 0.4,
+ "reference": "AOI median",
+ "provenance": {
+  "source": "TEST FIXTURE - not real data",
+  "product": "Sentinel-1 IW SLC, HyP3 INSAR_GAMMA unwrapped LOS displacement",
+  "scenes": [
+   {
+    "id": "FIXTURE_PAIR_1",
+    "date": "2026-01-01",
+    "secondary_date": "2026-01-13"
+   },
+   {
+    "id": "FIXTURE_PAIR_2",
+    "date": "2026-01-13",
+    "secondary_date": "2026-01-25"
+   },
+   {
+    "id": "FIXTURE_PAIR_3",
+    "date": "2026-01-25",
+    "secondary_date": "2026-02-06"
+   },
+   {
+    "id": "FIXTURE_PAIR_4",
+    "date": "2026-02-06",
+    "secondary_date": "2026-02-18"
+   }
+  ],
+  "processing": "Per pair: median LOS displacement in a 6x6 pixel window per cell, pixels below the coherence threshold masked, reference-area median subtracted; pairs chained into a cumulative series; velocity = least-squares slope (mm/yr).",
+  "script": "scripts/satellite/insar_subsidence.py",
+  "generated_at": "2026-11-30T08:39:46+00:00",
+  "notes": "Line-of-sight movement relative to the reference area, not vertical and not GPS-validated. Negative = moving away from the satellite (often subsidence)."
+ },
+ "cells": {
+  "r30c23": {
+   "velocity_mm_yr": -23.1,
+   "cumulative_mm": -3.0,
+   "mean_coherence": 0.62,
+   "n_pairs": 4
+  },
+  "r20c20": {
+   "velocity_mm_yr": 0.3,
+   "cumulative_mm": 0.1,
+   "mean_coherence": 0.79,
+   "n_pairs": 4
+  }
+ }
+}

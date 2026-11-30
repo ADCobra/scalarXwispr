@@ -1,4 +1,4 @@
-const VERSION = 'jb-v4';
+const VERSION = 'jb-v8';
 const SHELL = [
   '/', '/index.html', '/css/app.css', '/js/app.js', '/js/voice.js', '/js/queue.js',
   '/vendor/leaflet/leaflet.css', '/vendor/leaflet/leaflet.js',

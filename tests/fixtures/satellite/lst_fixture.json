@@ -1,0 +1,15 @@
+{
+  "note": "TEST FIXTURE - not real data. Hand-made ST_B10 digital numbers for 5 grid cells and 2 fake scenes, used only by --dry-run and pytest.",
+  "scenes": [
+    {
+      "id": "FIXTURE_SCENE_A", "date": "2026-01-01", "cloud_cover": 3,
+      "dn": { "r30c23": 48318, "r30c24": 46562, "r31c23": 46562, "r10c10": 46270, "r40c40": 46855 },
+      "qa": { "r30c23": 21824, "r30c24": 21824, "r31c23": 21824, "r10c10": 21824, "r40c40": 21824 }
+    },
+    {
+      "id": "FIXTURE_SCENE_B", "date": "2026-01-17", "cloud_cover": 8,
+      "dn": { "r30c23": 48610, "r30c24": 46562, "r31c23": 46855, "r10c10": 46270, "r40c40": 46855 },
+      "qa": { "r30c23": 21824, "r30c24": 21824, "r31c23": 21824, "r10c10": 22280, "r40c40": 21824 }
+    }
+  ]
+}

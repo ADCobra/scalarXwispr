@@ -1,6 +1,6 @@
 {
   "name": "jharia-bol",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "description": "Voice-first coal-fire hazard reporting for Jharia",
   "main": "server.js",
   "directories": {
@@ -11,7 +11,9 @@
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js",
     "train": "node --disable-warning=ExperimentalWarning scripts/train.js",
-    "eval": "node --disable-warning=ExperimentalWarning scripts/eval.js"
+    "eval": "node --disable-warning=ExperimentalWarning scripts/eval.js",
+    "train:risk": "node --disable-warning=ExperimentalWarning scripts/train_risk.js",
+    "test:satellite": "python -m pytest scripts/satellite -q"
   },
   "license": "MIT",
   "dependencies": {
@@ -19,6 +21,6 @@
     "leaflet": "1.9"
   },
   "engines": {
-    "node": ">=22.5"
+    "node": ">=22.13"
   }
 }

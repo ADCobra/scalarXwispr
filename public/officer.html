@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jharia Bol — Officer dashboard</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23d9480f%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22white%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23ffd60a%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%23111111%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="/css/app.css">
   <link rel="stylesheet" href="/css/officer.css">
@@ -14,8 +14,11 @@
     <a class="brand" href="/"><span class="brand-mark">बो</span>Jharia Bol <small>· officer dashboard</small></a>
     <div class="live"><span class="dot" id="liveDot"></span><span id="liveText">connecting…</span></div>
     <nav class="nav">
+      <button class="hbtn on" id="autopilotBtn" title="When off, every agent proposal waits for you">🤖 Autopilot on</button>
+      <button class="hbtn" id="retrainBtn" title="Retrain the model with your hazard corrections">🧠 Retrain model</button>
       <button class="hbtn" id="voiceAlerts" title="Speak alerts out loud">🔇 Voice alerts off</button>
       <button class="hbtn hidden" id="resetBtn" title="Restore the 20 sample reports">↺ Reset demo</button>
+      <a href="/how">How it works</a>
       <a href="/">Resident app</a>
     </nav>
   </header>
@@ -29,19 +32,42 @@
         <span><i style="background:var(--high)"></i>High</span>
         <span><i style="background:var(--med)"></i>Medium</span>
         <span><i style="background:var(--low)"></i>Low</span>
-        <span><i style="background:#adb5bd"></i>Resolved</span>
+        <span><i style="background:#bdbdbd"></i>Resolved</span>
         <span><i class="ring"></i>Hotspot (3+ reports)</span>
       </div>
+      <div class="layer-legend hidden" id="layerLegend"></div>
     </div>
 
     <aside class="side">
+      <div class="side-help">🤖 <span>The agent sorts every report and proposes what to do. You approve, edit or reject — click any ticket, pin or map cell for details.</span> <a href="/how">How it works →</a></div>
+      <div class="agent-mode muted" id="agentMode"></div>
+      <section class="approvals hidden" id="approvalsWrap">
+        <h2>✋ Approvals waiting <span class="count" id="approvalCount">0</span></h2>
+        <div id="approvals"></div>
+      </section>
+
       <section class="priority">
         <h2>🚨 Pehle yahan jaayein <small>Where to send a team first</small></h2>
         <ol id="priority"></ol>
       </section>
 
+      <section class="risk" id="riskWrap">
+        <h2>🛰️ Inspect first <small id="riskLabel">Risk index — not a trained prediction</small></h2>
+        <p class="risk-mode" id="riskMode"></p>
+        <ol id="riskTop"></ol>
+        <p class="risk-layers" id="riskLayers"></p>
+      </section>
+
       <section class="stats" id="stats"></section>
 
+      <div class="tabs" id="tabs">
+        <button data-tab="tickets" class="active">Tickets</button>
+        <button data-tab="feed">🤖 Agent activity</button>
+      </div>
+
+      <div id="tab-feed" class="hidden"><ul class="feed" id="feed"></ul></div>
+
+      <div id="tab-tickets">
       <div class="filters" id="filters">
         <button data-f="open" class="active">Open</button>
         <button data-f="New">New</button>
@@ -50,6 +76,7 @@
         <button data-f="all">All</button>
       </div>
       <ul class="list" id="list"></ul>
+      </div>
     </aside>
   </div>
 
@@ -57,6 +84,27 @@
     <div class="drawer-inner">
       <button class="close" id="closeDrawer" aria-label="Close">✕</button>
       <div id="detail"></div>
+      <h3>Satellite evidence <small class="muted">— within 300 m of the report</small></h3>
+      <div id="tkSat" class="sat"></div>
+      <div id="groundEvt" class="ground hidden">
+        <h3>Confirm ground event <small class="muted">— labels for the future trained risk model</small></h3>
+        <div class="row">
+          <select id="groundType" style="flex:1">
+            <option value="collapse">Collapse</option>
+            <option value="subsidence">New subsidence</option>
+            <option value="fire">Fire outbreak</option>
+          </select>
+          <button class="btn ghost small" id="groundBtn">📌 Confirm</button>
+        </div>
+        <div id="groundList" class="muted"></div>
+      </div>
+      <h3>Correct the detected hazards <small class="muted">— teaches the model next time you retrain</small></h3>
+      <div class="chips" id="hzEdit"></div>
+      <button class="btn ghost small" id="saveHz" style="margin-top:8px">Save hazards</button>
+      <h3>Agent on this ticket</h3>
+      <div id="tkTeam" class="muted"></div>
+      <ul class="feed small" id="tkActions"></ul>
+      <button class="btn ghost small" id="askNow">🤖 Ask resident now</button>
       <h3>Update</h3>
       <div class="row">
         <select id="statusSel" style="flex:1">
@@ -66,6 +114,14 @@
       <h3>Message to resident <small class="muted">— click the box and dictate with your Wispr Flow hotkey</small></h3>
       <textarea id="noteBox" placeholder="Team bhej di gayi hai, kal tak barricade lag jayega"></textarea>
       <button class="btn primary block" id="saveBtn" style="margin-top:10px">Save & notify resident</button>
+    </div>
+  </div>
+
+  <div class="drawer hidden" id="trainModal" style="justify-content:center;align-items:center">
+    <div class="card" style="width:min(520px,94vw)">
+      <h2>🧠 Retrain model</h2>
+      <div id="trainBody"></div>
+      <button class="btn primary block" id="trainClose" style="margin-top:12px">Close</button>
     </div>
   </div>
 
@@ -80,6 +136,7 @@
   </div>
 
   <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/js/officer-layers.js"></script>
   <script src="/js/officer.js"></script>
 </body>
 </html>

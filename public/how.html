@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>Jharia Bol — How it works</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23ffd60a%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%23111111%22%3E%E0%A4%AC%E0%A5%8B%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/how.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">बो</span>Jharia Bol <small>· how it works</small></a>
+    <nav class="nav">
+      <a href="/">Report a hazard</a>
+      <a href="/how" class="active">How it works</a>
+      <a href="/officer">Officer</a>
+    </nav>
+  </header>
+
+  <main class="how">
+    <section class="intro">
+      <h1>Residents speak. The agent sorts. Officers decide. Satellites check.</h1>
+      <p>Jharia has burned underground for a century. People who live on top of the fires see the warning signs first — smoke, cracks, hot or sinking ground. Jharia Bol lets them report it by voice, in their own language, and gets the right help there in the right order.</p>
+      <p class="hi">झरिया बोल: बोलकर खतरा बताइए — एजेंट समझता है, अफ़सर फ़ैसला करते हैं, सैटेलाइट जाँच करता है।</p>
+      <div class="jump">
+        <a href="#resident">1 · Reporting</a>
+        <a href="#agent">2 · The agent</a>
+        <a href="#satellite">3 · Satellites & risk</a>
+        <a href="#data">4 · What data is real</a>
+      </div>
+    </section>
+
+    <section class="block" id="resident">
+      <div class="block-head"><span class="num">1</span><div><h2>A resident reports a hazard</h2><p>No typing, no forms, no app store. Works on a cheap phone and keeps working offline.</p></div></div>
+      <ol class="flow">
+        <li class="node"><span class="ic">🎙️</span><b>Speak</b><span>Hindi, Bengali or English — or record a voice note in Khortha, Santhali, any language</span></li>
+        <li class="node"><span class="ic">🧠</span><b>Understand</b><span>Keyword rules + a trained model find the hazard, place and who is at risk</span></li>
+        <li class="node"><span class="ic">🔁</span><b>Read back</b><span>The app says what it understood and asks only what is missing</span></li>
+        <li class="node"><span class="ic">🎫</span><b>Ticket</b><span>A JB number, spoken aloud. No network? Saved on the phone and sent later</span></li>
+        <li class="node dark"><span class="ic">📍</span><b>Live on the map</b><span>The officer dashboard gets it within a second</span></li>
+      </ol>
+      <p class="foot-note">Repeat reports of the same spot are merged, which raises the priority. Residents can ask "JB 42 ka kya hua?" by voice at any time.</p>
+    </section>
+
+    <section class="block" id="agent">
+      <div class="block-head"><span class="num">2</span><div><h2>The agent decides what happens next</h2><p>Every step it takes is written to the activity feed with a reason. Officers can approve, edit or reject anything.</p></div></div>
+      <div class="tree">
+        <div class="node wide"><span class="ic">📥</span><b>New report</b></div>
+        <div class="down"></div>
+        <div class="node wide"><span class="ic">🧭</span><b>Triage</b><span>Hazards · children, schools, homes nearby · how many people reported it · how sure the parser is · satellite evidence</span></div>
+        <div class="down"></div>
+        <div class="node decision"><b>How risky is it?</b></div>
+        <div class="split">
+          <div class="branch">
+            <div class="tag">Not sure</div>
+            <div class="node"><span class="ic">🔎</span><b>Officer reviews</b><span>The agent never guesses on unclear reports</span></div>
+          </div>
+          <div class="branch">
+            <div class="tag low">Low</div>
+            <div class="node"><span class="ic">📥</span><b>Acknowledge</b><span>Resident is told; the agent checks back in 24 h</span></div>
+          </div>
+          <div class="branch">
+            <div class="tag med">Medium</div>
+            <div class="node"><span class="ic">🚒</span><b>Propose nearest free team</b><span>Auto-approves after 30 min if autopilot is on · neighbours warned</span></div>
+          </div>
+          <div class="branch">
+            <div class="tag high">High</div>
+            <div class="node dark"><span class="ic">📋</span><b>Action plan</b><span>Team + warning + barricade · escalates to a senior officer after 15 min</span></div>
+          </div>
+        </div>
+        <div class="merge"></div>
+        <div class="node wide"><span class="ic">❓</span><b>Check-in with the resident</b><span>"Worse, same or fixed?" — worse raises the priority and can escalate</span></div>
+        <div class="down"></div>
+        <div class="node wide dark"><span class="ic">✔️</span><b>Resolved</b><span>The resident confirms it is fixed — if not, the ticket reopens</span></div>
+      </div>
+      <div class="side-notes">
+        <div><b>✎ It learns</b> Officers correct wrong hazards in one click. "Retrain model" uses those corrections and shows accuracy before and after.</div>
+        <div><b>🔒 Privacy</b> Residents only see their own tickets and warnings for their own area. The officer view can be locked with a PIN.</div>
+        <div><b>🔑 No keys needed</b> Wispr Flow and Gemini make it better when keys are set, but everything works without them.</div>
+      </div>
+    </section>
+
+    <section class="block" id="satellite">
+      <div class="block-head"><span class="num">3</span><div><h2>Satellites check what residents say</h2><p>Four free data sources on one 250 m grid over the coalfield. A missing layer is shown as missing — never as zero.</p></div></div>
+      <div class="sources">
+        <div class="src" data-layer="lst"><span class="ic">🌡️</span><b>NASA/USGS Landsat 8/9</b><span>Surface heat vs. the area median</span><em class="badge">…</em></div>
+        <div class="src" data-layer="insar"><span class="ic">🕳️</span><b>Sentinel-1 InSAR</b><span>Ground sinking, mm per year · processed at NASA's ASF</span><em class="badge">…</em></div>
+        <div class="src" data-layer="firms"><span class="ic">🔥</span><b>NASA FIRMS</b><span>Active fire detections from NASA's VIIRS feed</span><em class="badge">…</em></div>
+        <div class="src" data-layer="fire_zones"><span class="ic">⬛</span><b>Known fire zones</b><span>Mapped fire boundaries</span><em class="badge">…</em></div>
+      </div>
+      <div class="merge"></div>
+      <div class="node wide"><span class="ic">🗺️</span><b>250 m grid over Jharia</b><span>2,842 cells · every value keeps its scene IDs and dates</span></div>
+      <div class="split two">
+        <div class="branch">
+          <div class="tag">On each report</div>
+          <div class="node"><span class="ic">🛰️</span><b>Evidence within 300 m</b><span>Only signals that match the reported hazard count: heat +2 · sinking +3 · fire +2 · fire zone +1 (max +4 urgency points)</span></div>
+          <div class="down"></div>
+          <div class="node dark"><b>"Residents and satellite agree"</b><span>Shown to the officer with full provenance; the resident hears one short line</span></div>
+        </div>
+        <div class="branch">
+          <div class="tag">Across the whole area</div>
+          <div class="node"><span class="ic">📊</span><b>Risk index per cell</b><span>Reports 35% · sinking 25% · heat 20% · fire 10% · fire zone 10%, re-weighted when a layer is missing</span></div>
+          <div class="down"></div>
+          <div class="node dark"><b>"Inspect first" list</b><span>The agent proposes a pre-emptive inspection — an officer must approve it</span></div>
+        </div>
+      </div>
+      <div class="merge"></div>
+      <div class="node wide"><span class="ic">📌</span><b>Officers confirm real ground events</b><span>After 50 confirmed events, a trained model replaces the index and shows its accuracy on later data. Until then the label says <i>"Risk index — not a trained prediction"</i>.</span></div>
+    </section>
+
+    <section class="block" id="data">
+      <div class="block-head"><span class="num">4</span><div><h2>What data is real right now</h2><p>Read live from this server.</p></div></div>
+      <div id="dataList" class="data-list"><p class="muted">Loading…</p></div>
+      <h3 class="legend-title">Colours used across the app</h3>
+      <div class="swatches">
+        <span><i class="sw high"></i>High urgency</span>
+        <span><i class="sw med"></i>Medium</span>
+        <span><i class="sw low"></i>Low</span>
+        <span><i class="sw res"></i>Resolved</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="/">🎙️ Report a hazard</a>
+        <a class="btn" href="/officer">Open the officer dashboard</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/how.js"></script>
+</body>
+</html>

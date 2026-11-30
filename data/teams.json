@@ -1,0 +1,6 @@
+[
+  { "id": "T1", "name": "Team Agni", "base": "Jharia Bazar", "lat": 23.7453, "lng": 86.4111, "available": true },
+  { "id": "T2", "name": "Team Dharti", "base": "Lodna", "lat": 23.7298, "lng": 86.4262, "available": true },
+  { "id": "T3", "name": "Team Suraksha", "base": "Bhowra", "lat": 23.7131, "lng": 86.4167, "available": true },
+  { "id": "T4", "name": "Team Rahat", "base": "Kusunda", "lat": 23.7795, "lng": 86.3998, "available": true }
+]

@@ -19,7 +19,12 @@
       savedPhoneSub: 'Network aate hi apne aap bhej denge.', listen: '🔊 Sunein', ticketStatus: 'Haal', officerNote: 'Officer ka sandesh',
       needPlace: 'Pehle jagah chunein', reporters: 'logon ne bataya', noMic: 'Is browser mein mic nahi chalega. Chrome use karein, ya likhein / sample try karein.',
       offline: 'Network nahi hai. Report phone par save hogi aur baad mein apne aap jayegi.', pending: 'report bhejni baaki',
-      greet: 'Hindi ke liye yeh button dabaayein', listeningYesNo: 'Sun rahe hain — haan ya nahi boliye', speechOffline: 'Bina network ke browser sun nahi pata. Neeche likh dijiye — report phone par save ho jayegi.', offlineRaw: 'Network nahi hai. Aapki baat phone par save hogi, aur network aate hi samajh kar team ko bhej denge.', tapMicToAnswer: 'Mic dabaakar haan ya nahi boliye', merged: 'Is jagah se pehle bhi report aayi thi — aapki report usi ticket mein jod di gayi, ab yeh aur zaroori hai.'
+      greet: 'Hindi ke liye yeh button dabaayein', listeningYesNo: 'Sun rahe hain — haan ya nahi boliye', speechOffline: 'Bina network ke browser sun nahi pata. Neeche likh dijiye — report phone par save ho jayegi.', offlineRaw: 'Network nahi hai. Aapki baat phone par save hogi, aur network aate hi samajh kar team ko bhej denge.', tapMicToAnswer: 'Mic dabaakar haan ya nahi boliye', merged: 'Is jagah se pehle bhi report aayi thi — aapki report usi ticket mein jod di gayi, ab yeh aur zaroori hai.',
+      checkinTitle: '🤖 Aapse ek sawaal', worse: '📈 Badh raha hai', same: '➖ Waisa hi hai', fixed: '✅ Theek ho gaya', closeYes: '✅ Haan, theek hai', closeNo: '❌ Nahi, theek nahi',
+      team: 'Team', escalatedTxt: 'Senior officer ko bataya gaya', areaWarn: '⚠️ Aapke ilaake ke liye chetavani', answerByVoice: 'Mic dabaakar jawaab boliye — ya button dabaayein',
+      how1: 'Boliye', how1s: 'Apni bhasha mein', how2: 'Check karein', how2s: 'Hum padhkar sunaayenge', how3: 'Ticket', how3s: 'JB number milega',
+      how4: 'Madad aayegi', how4s: 'Hum haal poochhenge', howMore: 'Poora tareeka dekhein →', navHow: 'Kaise kaam karta hai',
+      typedPh: 'Jaise: Bokapahari mein school ke peeche daraar se dhuan nikal raha hai'
     },
     en: {
       title: 'Seen a hazard? Just say it.', subtitle: 'Smoke, fire, cracks, sinking ground, hot ground or gas.',
@@ -32,7 +37,12 @@
       savedPhoneSub: 'It will be sent automatically when the network is back.', listen: '🔊 Listen', ticketStatus: 'Status', officerNote: 'Officer note',
       needPlace: 'Choose a place first', reporters: 'people reported', noMic: 'This browser cannot listen. Use Chrome, or type / try a sample.',
       offline: 'No network. Reports will be saved on this phone and sent later.', pending: 'report waiting to send',
-      greet: 'Tap here for English', listeningYesNo: 'Listening — say yes or no', speechOffline: 'Browser speech needs internet. Type below instead — the report will be saved on this phone.', offlineRaw: 'No network. Your words are saved on this phone and will be understood and sent to the team when the network is back.', tapMicToAnswer: 'Tap the mic and say yes or no', merged: 'Someone reported this spot already — your report was added to that ticket, which raises its priority.'
+      greet: 'Tap here for English', listeningYesNo: 'Listening — say yes or no', speechOffline: 'Browser speech needs internet. Type below instead — the report will be saved on this phone.', offlineRaw: 'No network. Your words are saved on this phone and will be understood and sent to the team when the network is back.', tapMicToAnswer: 'Tap the mic and say yes or no', merged: 'Someone reported this spot already — your report was added to that ticket, which raises its priority.',
+      checkinTitle: '🤖 A quick question', worse: '📈 Getting worse', same: '➖ Same as before', fixed: '✅ Fixed', closeYes: '✅ Yes, it is fine', closeNo: '❌ No, not fixed',
+      team: 'Team', escalatedTxt: 'Escalated to a senior officer', areaWarn: '⚠️ Warning for your area', answerByVoice: 'Tap the mic and answer — or tap a button',
+      how1: 'Speak', how1s: 'In your language', how2: 'Check', how2s: 'We read it back', how3: 'Ticket', how3s: 'You get a JB number',
+      how4: 'Help comes', how4s: 'We follow up', howMore: 'See how it works →', navHow: 'How it works',
+      typedPh: 'E.g. Smoke is coming out of a crack behind the school in Bokapahari'
     },
     bn: {
       title: 'Bipod dekhechhen? Bole din.', subtitle: 'Dhonya, agun, phatol, mati dhosa, gorom mati ba gas.',
@@ -45,7 +55,12 @@
       savedPhoneSub: 'Network ele nijei pathano hobe.', listen: '🔊 Shunun', ticketStatus: 'Obostha', officerNote: 'Officer-er note',
       needPlace: 'Age jayga bechhe nin', reporters: 'jon janiyechhen', noMic: 'Ei browser-e mic cholbe na. Chrome use korun.',
       offline: 'Network nei. Report phone-e save hobe.', pending: 'report pathano baki',
-      greet: 'Banglar jonno ei button chapun', listeningYesNo: 'Shunchhi — hyan ba na bolun', speechOffline: 'Network chhara browser shunte pare na. Niche likhun.', offlineRaw: 'Network nei. Apnar kotha phone-e save holo, network ele bujhe team-ke pathano hobe.', tapMicToAnswer: 'Mic chepe hyan ba na bolun', merged: 'Ei jayga theke aage-o report esechhe — apnar report sei ticket-e jog kora holo.'
+      greet: 'Banglar jonno ei button chapun', listeningYesNo: 'Shunchhi — hyan ba na bolun', speechOffline: 'Network chhara browser shunte pare na. Niche likhun.', offlineRaw: 'Network nei. Apnar kotha phone-e save holo, network ele bujhe team-ke pathano hobe.', tapMicToAnswer: 'Mic chepe hyan ba na bolun', merged: 'Ei jayga theke aage-o report esechhe — apnar report sei ticket-e jog kora holo.',
+      checkinTitle: '🤖 Ekti proshno', worse: '📈 Barchhe', same: '➖ Ek-i rokom', fixed: '✅ Thik hoye gechhe', closeYes: '✅ Hyan, thik achhe', closeNo: '❌ Na, thik hoyni',
+      team: 'Team', escalatedTxt: 'Senior officer-ke janano hoyechhe', areaWarn: '⚠️ Apnar elakar jonno sotorkota', answerByVoice: 'Mic chepe uttor bolun — ba button chapun',
+      how1: 'Bolun', how1s: 'Nijer bhashay', how2: 'Mile dekhun', how2s: 'Amra pore shonabo', how3: 'Ticket', how3s: 'JB number paben',
+      how4: 'Sahajyo ashbe', how4s: 'Amra khobor nebo', howMore: 'Kibhabe kaj kore dekhun →', navHow: 'Kibhabe kaj kore',
+      typedPh: 'Jemon: Bokapaharite schooler pichhone fatol theke dhoa berochhe'
     }
   };
 
@@ -90,6 +105,7 @@
     document.querySelectorAll('.lang').forEach(b => b.classList.toggle('active', b.dataset.lang === state.lang));
     const dict = T[L()];
     document.querySelectorAll('[data-i18n]').forEach(el => { const v = dict[el.dataset.i18n]; if (v) el.textContent = v; });
+    document.querySelectorAll('[data-i18n-ph]').forEach(el => { const v = dict[el.dataset.i18nPh]; if (v) el.placeholder = v; });
     document.documentElement.lang = L();
     renderSamples();
     renderMine();
@@ -307,7 +323,7 @@
         state.lastQueued = true;
         location.hash = '#/ticket/queued';
       } else {
-        state.justCreated = { id: out.report.id, confirmation: out.confirmation, merged: out.merged };
+        state.justCreated = { id: out.report.id, confirmation: out.confirmation, merged: out.merged, say: out.agent && out.agent.say };
         location.hash = `#/ticket/${out.report.id}`;
       }
     } catch (e) {
@@ -331,17 +347,25 @@
     const lang = L();
     const fresh = state.justCreated && state.justCreated.id === r.id ? state.justCreated : null;
     card.innerHTML = `
-      ${fresh ? `<div class="big-check">✓</div><h2>${t('registered')}</h2>${fresh.merged ? `<p class="muted">${t('merged')}</p>` : ''}` : ''}
+      ${fresh ? `<div class="big-check">✓</div><h2>${t('registered')}</h2>${fresh.merged ? `<p class="muted">${t('merged')}</p>` : ''}<p class="agent-say hidden" id="tkSay"></p>` : ''}
       <div class="ticket-num"></div>
       <p><span class="status ${r.status === 'Team sent' ? '' : r.status}" data-s="${r.status}">${STATUS_TXT[lang][r.status]}</span>
          <span class="urg ${r.urgency}">${r.urgency}</span></p>
       <div class="chips" style="justify-content:center;margin:10px 0">${r.hazards.map(h => `<span class="chip hz">${HZ[lang][h]}</span>`).join('')}</div>
       <p class="muted" id="tkWhere"></p>
       ${r.reporters > 1 ? `<p class="muted">👥 ${r.reporters} ${t('reporters')}</p>` : ''}
+      <p class="muted" id="tkTeam"></p>
+      <p class="sat-say hidden" id="tkSatSay"></p>
+      ${r.escalated && r.status !== 'Resolved' ? `<p class="esc-tag">⬆️ ${t('escalatedTxt')}</p>` : ''}
       <div id="tkNote"></div>
       <button class="btn primary" id="listenBtn" style="margin-top:10px">${t('listen')}</button>`;
     card.querySelector('.ticket-num').textContent = r.id;
     $('tkWhere').textContent = [r.locality, r.landmark].filter(Boolean).join(' · ');
+    $('tkTeam').textContent = r.team && r.status !== 'Resolved' ? `🚒 ${t('team')}: ${r.team.name} (${r.team.base})` : '';
+    const satLine = data.satellite && data.satellite[lang];
+    if (satLine) { $('tkSatSay').textContent = '🛰️ ' + satLine; $('tkSatSay').classList.remove('hidden'); }
+    const satSpoken = data.satellite && data.satellite.available ? satLine : '';
+    if (fresh && fresh.say) { $('tkSay').textContent = '🤖 ' + fresh.say; $('tkSay').classList.remove('hidden'); }
     if (r.officer_note) {
       const n = document.createElement('div');
       n.className = 'question';
@@ -349,18 +373,101 @@
       n.textContent = `${t('officerNote')}: ${r.officer_note}`;
       $('tkNote').appendChild(n);
     }
-    $('listenBtn').onclick = () => Voice.speak(data.statusLine, lang);
-    if (fresh) { state.justCreated = null; Voice.speak(fresh.confirmation, lang); }
+    $('listenBtn').onclick = () => Voice.speak([data.statusLine, satLine].filter(Boolean).join(' '), lang);
     watch(r.id);
     renderMine();
+    if (fresh) {
+      state.justCreated = null;
+      await Voice.speak([fresh.confirmation, fresh.say, satSpoken].filter(Boolean).join(' '), lang);
+    }
+    if (location.hash === `#/ticket/${r.id}`) loadCheckin(r.id);
+  }
+
+  const onTicket = id => location.hash === `#/ticket/${id}`;
+
+  async function loadCheckin(id) {
+    let c = null;
+    try { c = (await api(`/api/reports/${encodeURIComponent(id)}/checkin?lang=${L()}`)).checkin; } catch {}
+    if (!onTicket(id)) return;
+    if (!c) { $('checkinBox').classList.add('hidden'); return; }
+    showCheckin(id, c);
+  }
+
+  function showCheckin(id, c) {
+    const box = $('checkinBox');
+    const opts = c.kind === 'closing' ? [['fixed', t('closeYes')], ['notfixed', t('closeNo')]] : [['worse', t('worse')], ['same', t('same')], ['fixed', t('fixed')]];
+    box.innerHTML = `<h3>${t('checkinTitle')}</h3><p class="checkin-q"></p>
+      <div class="center"><button class="mic small-mic" id="checkinMic" aria-label="Answer by voice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>
+      </button></div>
+      <div class="row checkin-opts">${opts.map(([v, label]) => `<button class="btn ghost" data-answer="${v}">${label}</button>`).join('')}</div>
+      <p class="muted center" id="checkinHint">${t('answerByVoice')}</p>`;
+    box.querySelector('.checkin-q').textContent = c.question;
+    box.classList.remove('hidden');
+    box.querySelectorAll('[data-answer]').forEach(b => b.onclick = () => { Voice.stop(); answerCheckin(id, { answer: b.dataset.answer }); });
+    $('checkinMic').onclick = () => { Voice.hush(); Voice.stop(); setTimeout(() => listenCheckin(id), 150); };
+    if (state.spokenCheckin === c.id) return;
+    state.spokenCheckin = c.id;
+    Voice.speak(c.question, L()).then(() => { if (onTicket(id) && Voice.canListen) listenCheckin(id); });
+  }
+
+  async function listenCheckin(id) {
+    const mic = $('checkinMic');
+    if (!mic || !Voice.canListen) return;
+    try {
+      mic.classList.add('listening');
+      $('checkinHint').textContent = '🎙️ ' + t('listening');
+      const heard = await Voice.listen({ lang: L(), maxMs: 7000 });
+      if (onTicket(id)) await answerCheckin(id, { text: heard });
+    } catch (e) {
+      if ($('checkinHint')) $('checkinHint').textContent = t('answerByVoice');
+    } finally {
+      if ($('checkinMic')) $('checkinMic').classList.remove('listening');
+    }
+  }
+
+  async function answerCheckin(id, body) {
+    try {
+      const out = await api(`/api/reports/${encodeURIComponent(id)}/checkin`, { ...body, lang: L() });
+      if (out.outcome === 'unclear') {
+        $('checkinHint').textContent = `${body.text ? `"${body.text}" — ` : ''}${out.say}`;
+        Voice.speak(out.say, L());
+        return;
+      }
+      $('checkinBox').classList.add('hidden');
+      toast('🤖 ' + out.say, 5000);
+      await Voice.speak(out.say, L());
+      if (onTicket(id)) renderTicket(id);
+    } catch (e) {
+      toast(`Error: ${e.message}`);
+    }
+  }
+
+  function showWarning(w) {
+    const text = w.text[L()] || w.text.hi;
+    const el = $('areaWarn');
+    el.innerHTML = `<b></b><span></span>`;
+    el.querySelector('b').textContent = t('areaWarn');
+    el.querySelector('span').textContent = text;
+    el.classList.remove('hidden');
+    if (!location.hash.startsWith('#/ticket/')) toast('⚠️ ' + text, 7000);
+    Voice.speak(text, L());
+  }
+
+  function ticketIds() {
+    return [...new Set([state.watching, ...ReportQueue.mine().map(m => m.id)].filter(Boolean))].slice(0, 20);
   }
 
   function stream() {
-    if (state.es) return state.es;
-    state.es = new EventSource('/api/stream');
+    const ids = ticketIds();
+    const key = ids.join(',');
+    if (state.es && state.esKey === key) return state.es;
+    if (state.es) state.es.close();
+    state.esKey = key;
+    state.es = new EventSource(`/api/stream?tickets=${encodeURIComponent(key)}`);
     state.es.addEventListener('report:updated', e => {
       const r = JSON.parse(e.data);
-      if (state.watching === r.id && location.hash === `#/ticket/${r.id}`) {
+      if (state.watching === r.id && onTicket(r.id)) {
         renderTicket(r.id).then(async () => {
           const d = await api(`/api/reports/${r.id}?lang=${L()}`);
           toast('🔔 ' + d.statusLine, 5000);
@@ -368,6 +475,12 @@
         });
       }
     });
+    state.es.addEventListener('checkin:due', e => {
+      const c = JSON.parse(e.data);
+      if (onTicket(c.id)) loadCheckin(c.id);
+      else toast(`🤖 ${c.id}: ${c.question[L()] || c.question.hi}`, 7000);
+    });
+    state.es.addEventListener('area:warning', e => showWarning(JSON.parse(e.data)));
     return state.es;
   }
   function watch(id) { state.watching = id; stream(); }
@@ -412,7 +525,7 @@
 
   function L_map(el) {
     const m = window.L.map(el, { zoomControl: true }).setView([23.735, 86.415], 13);
-    window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(m);
+    window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(m);
     return m;
   }
 
@@ -526,6 +639,7 @@
     route();
     updateOffline();
     ReportQueue.flush();
+    if (ReportQueue.mine().length) stream();
 
     try {
       state.health = await api('/api/health');
